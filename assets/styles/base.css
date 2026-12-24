@@ -1,0 +1,202 @@
+/*
+ * TEMEL STİLLER
+ * Tarayıcı varsayılanlarını sıfırlar (orijinal sitedeki Tailwind "preflight" ile aynı mantık)
+ * ve tüm sayfada geçerli olan genel kuralları içerir.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border: 0 solid #e4e4e7;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-base);
+  font-size: 16px;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+figure,
+blockquote {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+img,
+svg,
+video {
+  display: block;
+  vertical-align: middle;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background-color: transparent;
+  background-image: none;
+  cursor: pointer;
+  text-transform: none;
+}
+
+input::placeholder {
+  opacity: 1;
+}
+
+/* Orijinal sitedeki ".container" genişlikleri (birebir) */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1224px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1350px;
+  }
+}
+
+@media (min-width: 1500px) {
+  .container {
+    max-width: 1450px;
+  }
+}
+
+/* Orijinal temada 1260px ve altında konteyner tam genişliğe açılır (1320px > ekran) */
+@media screen and (max-width: 1260px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+@media (min-width: 1650px) {
+  .container {
+    max-width: 1500px;
+  }
+}
+
+/* Ekran okuyucular için gizli metin */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Çekmece / overlay açıkken sayfa kaymasın */
+body.no-scroll {
+  overflow: hidden;
+}
+
+/* Klavye ile gezinirken odak her zaman görünür olsun */
+:focus-visible {
+  outline: 2px solid #1634ff;
+  outline-offset: 2px;
+}
+
+/* Sayfa geçişi (nuxt.config.ts → pageTransition) */
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.15s;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
