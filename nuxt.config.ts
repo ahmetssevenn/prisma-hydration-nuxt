@@ -57,7 +57,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'tr' },
-      titleTemplate: (title?: string) => (title ? `${title} | PRISMA` : 'PRISMA | Hidrasyon ve Sporcu İçecekleri'),
+      titleTemplate: '%s | PRISMA',
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
     pageTransition: { name: 'page', mode: 'out-in' },
