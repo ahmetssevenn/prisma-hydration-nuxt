@@ -1,0 +1,6528 @@
+[
+  {
+    "id": "p001",
+    "slug": "prisma-hydration-cilek-karpuz-500-ml",
+    "name": "Prisma Hydration Çilek Karpuz 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Çilek Karpuz aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-cilek-karpuz-500-ml-1.svg",
+        "alt": "Prisma Hydration Çilek Karpuz 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-cilek-karpuz-500-ml-2.svg",
+        "alt": "Prisma Hydration Çilek Karpuz 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-cilek-karpuz-500-ml-3.svg",
+        "alt": "Prisma Hydration Çilek Karpuz 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 249,
+        "listPrice": 249,
+        "stock": 41
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 710,
+        "listPrice": 710,
+        "stock": 12
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 1145,
+        "listPrice": 1145,
+        "stock": 42
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 2615,
+        "listPrice": 2615,
+        "stock": 20
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000000000",
+    "salesRank": 43,
+    "createdAt": "2026-01-05T09:00:00.000Z"
+  },
+  {
+    "id": "p002",
+    "slug": "prisma-hydration-buzlu-lolipop-500-ml",
+    "name": "Prisma Hydration Buzlu Lolipop 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Buzlu Lolipop aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-buzlu-lolipop-500-ml-1.svg",
+        "alt": "Prisma Hydration Buzlu Lolipop 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-buzlu-lolipop-500-ml-2.svg",
+        "alt": "Prisma Hydration Buzlu Lolipop 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-buzlu-lolipop-500-ml-3.svg",
+        "alt": "Prisma Hydration Buzlu Lolipop 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 199,
+        "listPrice": 249,
+        "stock": 10
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 568,
+        "listPrice": 710,
+        "stock": 22
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 916,
+        "listPrice": 1145,
+        "stock": 56
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 2092,
+        "listPrice": 2615,
+        "stock": 4
+      }
+    ],
+    "rating": 4.43,
+    "reviewCount": 7,
+    "barcode": "8691000007919",
+    "salesRank": 204,
+    "createdAt": "2026-01-07T09:00:00.000Z"
+  },
+  {
+    "id": "p003",
+    "slug": "prisma-hydration-mavi-serinlik-500-ml",
+    "name": "Prisma Hydration Mavi Serinlik 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Mavi Serinlik aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-mavi-serinlik-500-ml-1.svg",
+        "alt": "Prisma Hydration Mavi Serinlik 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-mavi-serinlik-500-ml-2.svg",
+        "alt": "Prisma Hydration Mavi Serinlik 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-mavi-serinlik-500-ml-3.svg",
+        "alt": "Prisma Hydration Mavi Serinlik 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 187,
+        "listPrice": 249,
+        "stock": 57
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 533,
+        "listPrice": 710,
+        "stock": 19
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 859,
+        "listPrice": 1145,
+        "stock": 27
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1961,
+        "listPrice": 2615,
+        "stock": 41
+      }
+    ],
+    "rating": 4.25,
+    "reviewCount": 4,
+    "barcode": "8691000015838",
+    "salesRank": 842,
+    "createdAt": "2026-01-09T09:00:00.000Z"
+  },
+  {
+    "id": "p004",
+    "slug": "prisma-hydration-kar-topu-500-ml",
+    "name": "Prisma Hydration Kar Topu 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Kar Topu aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-kar-topu-500-ml-1.svg",
+        "alt": "Prisma Hydration Kar Topu 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-kar-topu-500-ml-2.svg",
+        "alt": "Prisma Hydration Kar Topu 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-kar-topu-500-ml-3.svg",
+        "alt": "Prisma Hydration Kar Topu 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 174,
+        "listPrice": 249,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 497,
+        "listPrice": 710,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 802,
+        "listPrice": 1145,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1830,
+        "listPrice": 2615,
+        "stock": 0
+      }
+    ],
+    "rating": 4.43,
+    "reviewCount": 7,
+    "barcode": "8691000023757",
+    "salesRank": 41,
+    "createdAt": "2026-01-11T09:00:00.000Z"
+  },
+  {
+    "id": "p005",
+    "slug": "prisma-hydration-mavi-ahududu-500-ml",
+    "name": "Prisma Hydration Mavi Ahududu 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Mavi Ahududu aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-mavi-ahududu-500-ml-1.svg",
+        "alt": "Prisma Hydration Mavi Ahududu 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-mavi-ahududu-500-ml-2.svg",
+        "alt": "Prisma Hydration Mavi Ahududu 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-mavi-ahududu-500-ml-3.svg",
+        "alt": "Prisma Hydration Mavi Ahududu 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 187,
+        "listPrice": 249,
+        "stock": 26
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 533,
+        "listPrice": 710,
+        "stock": 42
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 859,
+        "listPrice": 1145,
+        "stock": 24
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1961,
+        "listPrice": 2615,
+        "stock": 0
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "barcode": "8691000031676",
+    "salesRank": 992,
+    "createdAt": "2026-01-13T09:00:00.000Z"
+  },
+  {
+    "id": "p006",
+    "slug": "prisma-hydration-tropik-firtina-500-ml",
+    "name": "Prisma Hydration Tropik Fırtına 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Tropik Fırtına aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-tropik-firtina-500-ml-1.svg",
+        "alt": "Prisma Hydration Tropik Fırtına 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-tropik-firtina-500-ml-2.svg",
+        "alt": "Prisma Hydration Tropik Fırtına 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-tropik-firtina-500-ml-3.svg",
+        "alt": "Prisma Hydration Tropik Fırtına 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 174,
+        "listPrice": 249,
+        "stock": 19
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 497,
+        "listPrice": 710,
+        "stock": 14
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 802,
+        "listPrice": 1145,
+        "stock": 38
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1830,
+        "listPrice": 2615,
+        "stock": 47
+      }
+    ],
+    "rating": 4.44,
+    "reviewCount": 9,
+    "barcode": "8691000039595",
+    "salesRank": 599,
+    "createdAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "p007",
+    "slug": "prisma-hydration-gece-yarisi-500-ml",
+    "name": "Prisma Hydration Gece Yarısı 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Gece Yarısı aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-gece-yarisi-500-ml-1.svg",
+        "alt": "Prisma Hydration Gece Yarısı 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-gece-yarisi-500-ml-2.svg",
+        "alt": "Prisma Hydration Gece Yarısı 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-gece-yarisi-500-ml-3.svg",
+        "alt": "Prisma Hydration Gece Yarısı 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 249,
+        "listPrice": 249,
+        "stock": 48
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 710,
+        "listPrice": 710,
+        "stock": 36
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 1145,
+        "listPrice": 1145,
+        "stock": 59
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 2615,
+        "listPrice": 2615,
+        "stock": 4
+      }
+    ],
+    "rating": 4.57,
+    "reviewCount": 7,
+    "barcode": "8691000047514",
+    "salesRank": 179,
+    "createdAt": "2026-01-17T09:00:00.000Z"
+  },
+  {
+    "id": "p008",
+    "slug": "prisma-hydration-limon-misket-500-ml",
+    "name": "Prisma Hydration Limon Misket 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Limon Misket aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-limon-misket-500-ml-1.svg",
+        "alt": "Prisma Hydration Limon Misket 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-limon-misket-500-ml-2.svg",
+        "alt": "Prisma Hydration Limon Misket 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-limon-misket-500-ml-3.svg",
+        "alt": "Prisma Hydration Limon Misket 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 174,
+        "listPrice": 249,
+        "stock": 13
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 497,
+        "listPrice": 710,
+        "stock": 31
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 802,
+        "listPrice": 1145,
+        "stock": 20
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1830,
+        "listPrice": 2615,
+        "stock": 55
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000055433",
+    "salesRank": 16,
+    "createdAt": "2026-01-19T09:00:00.000Z"
+  },
+  {
+    "id": "p009",
+    "slug": "prisma-hydration-uzum-buzu-500-ml",
+    "name": "Prisma Hydration Üzüm Buzu 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Üzüm Buzu aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-uzum-buzu-500-ml-1.svg",
+        "alt": "Prisma Hydration Üzüm Buzu 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-uzum-buzu-500-ml-2.svg",
+        "alt": "Prisma Hydration Üzüm Buzu 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-uzum-buzu-500-ml-3.svg",
+        "alt": "Prisma Hydration Üzüm Buzu 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 249,
+        "listPrice": 249,
+        "stock": 54
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 710,
+        "listPrice": 710,
+        "stock": 38
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 1145,
+        "listPrice": 1145,
+        "stock": 5
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 2615,
+        "listPrice": 2615,
+        "stock": 53
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 3,
+    "barcode": "8691000063352",
+    "salesRank": 963,
+    "createdAt": "2026-01-21T09:00:00.000Z"
+  },
+  {
+    "id": "p010",
+    "slug": "prisma-hydration-portakal-mango-500-ml",
+    "name": "Prisma Hydration Portakal Mango 500 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Portakal Mango aromalı Prisma Hydration. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-portakal-mango-500-ml-1.svg",
+        "alt": "Prisma Hydration Portakal Mango 500 ml"
+      },
+      {
+        "src": "/images/products/prisma-hydration-portakal-mango-500-ml-2.svg",
+        "alt": "Prisma Hydration Portakal Mango 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-portakal-mango-500-ml-3.svg",
+        "alt": "Prisma Hydration Portakal Mango 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 249,
+        "listPrice": 249,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 710,
+        "listPrice": 710,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 1145,
+        "listPrice": 1145,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 2615,
+        "listPrice": 2615,
+        "stock": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 5,
+    "barcode": "8691000071271",
+    "salesRank": 953,
+    "createdAt": "2026-01-23T09:00:00.000Z"
+  },
+  {
+    "id": "p011",
+    "slug": "meyvana-izotonik-yesil-elma-500-ml",
+    "name": "Meyvana Izotonik Yeşil Elma 500 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Yeşil Elma aromalı Meyvana Izotonik. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-izotonik-yesil-elma-500-ml-1.svg",
+        "alt": "Meyvana Izotonik Yeşil Elma 500 ml"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-yesil-elma-500-ml-2.svg",
+        "alt": "Meyvana Izotonik Yeşil Elma 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-yesil-elma-500-ml-3.svg",
+        "alt": "Meyvana Izotonik Yeşil Elma 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 129,
+        "listPrice": 129,
+        "stock": 30
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 368,
+        "listPrice": 368,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 593,
+        "listPrice": 593,
+        "stock": 51
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1355,
+        "listPrice": 1355,
+        "stock": 35
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "barcode": "8691000079190",
+    "salesRank": 193,
+    "createdAt": "2026-01-25T09:00:00.000Z"
+  },
+  {
+    "id": "p012",
+    "slug": "meyvana-izotonik-seftali-500-ml",
+    "name": "Meyvana Izotonik Şeftali 500 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Şeftali aromalı Meyvana Izotonik. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-izotonik-seftali-500-ml-1.svg",
+        "alt": "Meyvana Izotonik Şeftali 500 ml"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-seftali-500-ml-2.svg",
+        "alt": "Meyvana Izotonik Şeftali 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-seftali-500-ml-3.svg",
+        "alt": "Meyvana Izotonik Şeftali 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 110,
+        "listPrice": 129,
+        "stock": 52
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 313,
+        "listPrice": 368,
+        "stock": 22
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 504,
+        "listPrice": 593,
+        "stock": 52
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1152,
+        "listPrice": 1355,
+        "stock": 38
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000087109",
+    "salesRank": 937,
+    "createdAt": "2026-01-27T09:00:00.000Z"
+  },
+  {
+    "id": "p013",
+    "slug": "meyvana-izotonik-cilek-karpuz-500-ml",
+    "name": "Meyvana Izotonik Çilek Karpuz 500 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "hidrasyon-icecekleri",
+    "categoryName": "Hidrasyon İçecekleri",
+    "description": [
+      "Çilek Karpuz aromalı Meyvana Izotonik. Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-izotonik-cilek-karpuz-500-ml-1.svg",
+        "alt": "Meyvana Izotonik Çilek Karpuz 500 ml"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-cilek-karpuz-500-ml-2.svg",
+        "alt": "Meyvana Izotonik Çilek Karpuz 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-izotonik-cilek-karpuz-500-ml-3.svg",
+        "alt": "Meyvana Izotonik Çilek Karpuz 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 103,
+        "listPrice": 129,
+        "stock": 39
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 294,
+        "listPrice": 368,
+        "stock": 15
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 474,
+        "listPrice": 593,
+        "stock": 22
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1084,
+        "listPrice": 1355,
+        "stock": 55
+      }
+    ],
+    "rating": 4.56,
+    "reviewCount": 9,
+    "barcode": "8691000095028",
+    "salesRank": 366,
+    "createdAt": "2026-01-29T09:00:00.000Z"
+  },
+  {
+    "id": "p014",
+    "slug": "prisma-energy-mavi-ahududu-330-ml",
+    "name": "Prisma Energy Mavi Ahududu 330 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Mavi Ahududu aromalı Prisma Energy. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-energy-mavi-ahududu-330-ml-1.svg",
+        "alt": "Prisma Energy Mavi Ahududu 330 ml"
+      },
+      {
+        "src": "/images/products/prisma-energy-mavi-ahududu-330-ml-2.svg",
+        "alt": "Prisma Energy Mavi Ahududu 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-energy-mavi-ahududu-330-ml-3.svg",
+        "alt": "Prisma Energy Mavi Ahududu 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 101,
+        "listPrice": 119,
+        "stock": 56
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 288,
+        "listPrice": 339,
+        "stock": 40
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 465,
+        "listPrice": 547,
+        "stock": 24
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1063,
+        "listPrice": 1250,
+        "stock": 31
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000102947",
+    "salesRank": 229,
+    "createdAt": "2026-01-31T09:00:00.000Z"
+  },
+  {
+    "id": "p015",
+    "slug": "prisma-energy-cilek-karpuz-330-ml",
+    "name": "Prisma Energy Çilek Karpuz 330 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Çilek Karpuz aromalı Prisma Energy. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-energy-cilek-karpuz-330-ml-1.svg",
+        "alt": "Prisma Energy Çilek Karpuz 330 ml"
+      },
+      {
+        "src": "/images/products/prisma-energy-cilek-karpuz-330-ml-2.svg",
+        "alt": "Prisma Energy Çilek Karpuz 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-energy-cilek-karpuz-330-ml-3.svg",
+        "alt": "Prisma Energy Çilek Karpuz 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 113,
+        "listPrice": 119,
+        "stock": 11
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 322,
+        "listPrice": 339,
+        "stock": 60
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 520,
+        "listPrice": 547,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1188,
+        "listPrice": 1250,
+        "stock": 14
+      }
+    ],
+    "rating": 4.43,
+    "reviewCount": 7,
+    "barcode": "8691000110866",
+    "salesRank": 315,
+    "createdAt": "2026-02-02T09:00:00.000Z"
+  },
+  {
+    "id": "p016",
+    "slug": "prisma-energy-limon-misket-330-ml",
+    "name": "Prisma Energy Limon Misket 330 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Limon Misket aromalı Prisma Energy. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-energy-limon-misket-330-ml-1.svg",
+        "alt": "Prisma Energy Limon Misket 330 ml"
+      },
+      {
+        "src": "/images/products/prisma-energy-limon-misket-330-ml-2.svg",
+        "alt": "Prisma Energy Limon Misket 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-energy-limon-misket-330-ml-3.svg",
+        "alt": "Prisma Energy Limon Misket 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 119,
+        "listPrice": 119,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 339,
+        "listPrice": 339,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 547,
+        "listPrice": 547,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1250,
+        "listPrice": 1250,
+        "stock": 0
+      }
+    ],
+    "rating": 3.78,
+    "reviewCount": 9,
+    "barcode": "8691000118785",
+    "salesRank": 281,
+    "createdAt": "2026-02-04T09:00:00.000Z"
+  },
+  {
+    "id": "p017",
+    "slug": "prisma-energy-tropik-firtina-330-ml",
+    "name": "Prisma Energy Tropik Fırtına 330 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Tropik Fırtına aromalı Prisma Energy. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-energy-tropik-firtina-330-ml-1.svg",
+        "alt": "Prisma Energy Tropik Fırtına 330 ml"
+      },
+      {
+        "src": "/images/products/prisma-energy-tropik-firtina-330-ml-2.svg",
+        "alt": "Prisma Energy Tropik Fırtına 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-energy-tropik-firtina-330-ml-3.svg",
+        "alt": "Prisma Energy Tropik Fırtına 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 95,
+        "listPrice": 119,
+        "stock": 60
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 271,
+        "listPrice": 339,
+        "stock": 33
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 438,
+        "listPrice": 547,
+        "stock": 42
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1000,
+        "listPrice": 1250,
+        "stock": 32
+      }
+    ],
+    "rating": 4.38,
+    "reviewCount": 8,
+    "barcode": "8691000126704",
+    "salesRank": 405,
+    "createdAt": "2026-02-06T09:00:00.000Z"
+  },
+  {
+    "id": "p018",
+    "slug": "prisma-energy-buzlu-lolipop-330-ml",
+    "name": "Prisma Energy Buzlu Lolipop 330 ml",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Buzlu Lolipop aromalı Prisma Energy. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-energy-buzlu-lolipop-330-ml-1.svg",
+        "alt": "Prisma Energy Buzlu Lolipop 330 ml"
+      },
+      {
+        "src": "/images/products/prisma-energy-buzlu-lolipop-330-ml-2.svg",
+        "alt": "Prisma Energy Buzlu Lolipop 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-energy-buzlu-lolipop-330-ml-3.svg",
+        "alt": "Prisma Energy Buzlu Lolipop 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 119,
+        "listPrice": 119,
+        "stock": 11
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 339,
+        "listPrice": 339,
+        "stock": 28
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 547,
+        "listPrice": 547,
+        "stock": 11
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1250,
+        "listPrice": 1250,
+        "stock": 23
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000134623",
+    "salesRank": 71,
+    "createdAt": "2026-02-08T09:00:00.000Z"
+  },
+  {
+    "id": "p019",
+    "slug": "voltera-max-visne-kola-250-ml",
+    "name": "Voltera Max Vişne Kola 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Vişne Kola aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-visne-kola-250-ml-1.svg",
+        "alt": "Voltera Max Vişne Kola 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-visne-kola-250-ml-2.svg",
+        "alt": "Voltera Max Vişne Kola 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-visne-kola-250-ml-3.svg",
+        "alt": "Voltera Max Vişne Kola 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 69,
+        "listPrice": 69,
+        "stock": 13
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 197,
+        "listPrice": 197,
+        "stock": 19
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 317,
+        "listPrice": 317,
+        "stock": 43
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 725,
+        "listPrice": 725,
+        "stock": 10
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000142542",
+    "salesRank": 219,
+    "createdAt": "2026-02-10T09:00:00.000Z"
+  },
+  {
+    "id": "p020",
+    "slug": "voltera-max-gece-yarisi-250-ml",
+    "name": "Voltera Max Gece Yarısı 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Gece Yarısı aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-gece-yarisi-250-ml-1.svg",
+        "alt": "Voltera Max Gece Yarısı 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-gece-yarisi-250-ml-2.svg",
+        "alt": "Voltera Max Gece Yarısı 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-gece-yarisi-250-ml-3.svg",
+        "alt": "Voltera Max Gece Yarısı 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 69,
+        "listPrice": 69,
+        "stock": 54
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 197,
+        "listPrice": 197,
+        "stock": 13
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 317,
+        "listPrice": 317,
+        "stock": 26
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 725,
+        "listPrice": 725,
+        "stock": 35
+      }
+    ],
+    "rating": 3.67,
+    "reviewCount": 3,
+    "barcode": "8691000150461",
+    "salesRank": 310,
+    "createdAt": "2026-02-12T09:00:00.000Z"
+  },
+  {
+    "id": "p021",
+    "slug": "voltera-max-yesil-elma-250-ml",
+    "name": "Voltera Max Yeşil Elma 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Yeşil Elma aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-yesil-elma-250-ml-1.svg",
+        "alt": "Voltera Max Yeşil Elma 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-yesil-elma-250-ml-2.svg",
+        "alt": "Voltera Max Yeşil Elma 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-yesil-elma-250-ml-3.svg",
+        "alt": "Voltera Max Yeşil Elma 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 69,
+        "listPrice": 69,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 197,
+        "listPrice": 197,
+        "stock": 48
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 317,
+        "listPrice": 317,
+        "stock": 15
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 725,
+        "listPrice": 725,
+        "stock": 12
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 4,
+    "barcode": "8691000158380",
+    "salesRank": 99,
+    "createdAt": "2026-02-14T09:00:00.000Z"
+  },
+  {
+    "id": "p022",
+    "slug": "voltera-max-portakal-mango-250-ml",
+    "name": "Voltera Max Portakal Mango 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Portakal Mango aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-portakal-mango-250-ml-1.svg",
+        "alt": "Voltera Max Portakal Mango 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-portakal-mango-250-ml-2.svg",
+        "alt": "Voltera Max Portakal Mango 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-portakal-mango-250-ml-3.svg",
+        "alt": "Voltera Max Portakal Mango 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 66,
+        "listPrice": 69,
+        "stock": 4
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 187,
+        "listPrice": 197,
+        "stock": 4
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 301,
+        "listPrice": 317,
+        "stock": 28
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 689,
+        "listPrice": 725,
+        "stock": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 5,
+    "barcode": "8691000166299",
+    "salesRank": 589,
+    "createdAt": "2026-02-16T09:00:00.000Z"
+  },
+  {
+    "id": "p023",
+    "slug": "voltera-max-uzum-buzu-250-ml",
+    "name": "Voltera Max Üzüm Buzu 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Üzüm Buzu aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-uzum-buzu-250-ml-1.svg",
+        "alt": "Voltera Max Üzüm Buzu 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-uzum-buzu-250-ml-2.svg",
+        "alt": "Voltera Max Üzüm Buzu 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-uzum-buzu-250-ml-3.svg",
+        "alt": "Voltera Max Üzüm Buzu 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 59,
+        "listPrice": 69,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 167,
+        "listPrice": 197,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 269,
+        "listPrice": 317,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 616,
+        "listPrice": 725,
+        "stock": 0
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000174218",
+    "salesRank": 409,
+    "createdAt": "2026-02-18T09:00:00.000Z"
+  },
+  {
+    "id": "p024",
+    "slug": "voltera-max-nane-limon-250-ml",
+    "name": "Voltera Max Nane Limon 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Nane Limon aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-nane-limon-250-ml-1.svg",
+        "alt": "Voltera Max Nane Limon 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-nane-limon-250-ml-2.svg",
+        "alt": "Voltera Max Nane Limon 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-nane-limon-250-ml-3.svg",
+        "alt": "Voltera Max Nane Limon 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 59,
+        "listPrice": 69,
+        "stock": 35
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 167,
+        "listPrice": 197,
+        "stock": 26
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 269,
+        "listPrice": 317,
+        "stock": 11
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 616,
+        "listPrice": 725,
+        "stock": 49
+      }
+    ],
+    "rating": 4.75,
+    "reviewCount": 4,
+    "barcode": "8691000182137",
+    "salesRank": 809,
+    "createdAt": "2026-02-20T09:00:00.000Z"
+  },
+  {
+    "id": "p025",
+    "slug": "voltera-max-kar-topu-250-ml",
+    "name": "Voltera Max Kar Topu 250 ml",
+    "brandSlug": "voltera",
+    "brandName": "VOLTERA",
+    "categorySlug": "enerji-icecekleri",
+    "categoryName": "Enerji İçecekleri",
+    "description": [
+      "Kar Topu aromalı Voltera Max. Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/voltera-max-kar-topu-250-ml-1.svg",
+        "alt": "Voltera Max Kar Topu 250 ml"
+      },
+      {
+        "src": "/images/products/voltera-max-kar-topu-250-ml-2.svg",
+        "alt": "Voltera Max Kar Topu 250 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/voltera-max-kar-topu-250-ml-3.svg",
+        "alt": "Voltera Max Kar Topu 250 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 69,
+        "listPrice": 69,
+        "stock": 46
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 197,
+        "listPrice": 197,
+        "stock": 11
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 317,
+        "listPrice": 317,
+        "stock": 43
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 725,
+        "listPrice": 725,
+        "stock": 11
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "barcode": "8691000190056",
+    "salesRank": 985,
+    "createdAt": "2026-02-22T09:00:00.000Z"
+  },
+  {
+    "id": "p026",
+    "slug": "prisma-hydration-stick-cilek-karpuz-16-adet",
+    "name": "Prisma Hydration Stick Çilek Karpuz 16 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Çilek Karpuz aromalı Prisma Hydration Stick. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-stick-cilek-karpuz-16-adet-1.svg",
+        "alt": "Prisma Hydration Stick Çilek Karpuz 16 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-cilek-karpuz-16-adet-2.svg",
+        "alt": "Prisma Hydration Stick Çilek Karpuz 16 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-cilek-karpuz-16-adet-3.svg",
+        "alt": "Prisma Hydration Stick Çilek Karpuz 16 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 549,
+        "listPrice": 549,
+        "stock": 33
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "barcode": "8691000197975",
+    "salesRank": 589,
+    "createdAt": "2026-02-24T09:00:00.000Z"
+  },
+  {
+    "id": "p027",
+    "slug": "prisma-hydration-stick-mavi-ahududu-16-adet",
+    "name": "Prisma Hydration Stick Mavi Ahududu 16 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Mavi Ahududu aromalı Prisma Hydration Stick. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-stick-mavi-ahududu-16-adet-1.svg",
+        "alt": "Prisma Hydration Stick Mavi Ahududu 16 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-mavi-ahududu-16-adet-2.svg",
+        "alt": "Prisma Hydration Stick Mavi Ahududu 16 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-mavi-ahududu-16-adet-3.svg",
+        "alt": "Prisma Hydration Stick Mavi Ahududu 16 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 549,
+        "listPrice": 549,
+        "stock": 26
+      }
+    ],
+    "rating": 4.78,
+    "reviewCount": 9,
+    "barcode": "8691000205894",
+    "salesRank": 385,
+    "createdAt": "2026-02-26T09:00:00.000Z"
+  },
+  {
+    "id": "p028",
+    "slug": "prisma-hydration-stick-limon-misket-16-adet",
+    "name": "Prisma Hydration Stick Limon Misket 16 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Limon Misket aromalı Prisma Hydration Stick. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-stick-limon-misket-16-adet-1.svg",
+        "alt": "Prisma Hydration Stick Limon Misket 16 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-limon-misket-16-adet-2.svg",
+        "alt": "Prisma Hydration Stick Limon Misket 16 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-limon-misket-16-adet-3.svg",
+        "alt": "Prisma Hydration Stick Limon Misket 16 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 549,
+        "listPrice": 549,
+        "stock": 4
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 6,
+    "barcode": "8691000213813",
+    "salesRank": 999,
+    "createdAt": "2026-02-28T09:00:00.000Z"
+  },
+  {
+    "id": "p029",
+    "slug": "prisma-hydration-stick-uzum-buzu-16-adet",
+    "name": "Prisma Hydration Stick Üzüm Buzu 16 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Üzüm Buzu aromalı Prisma Hydration Stick. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-stick-uzum-buzu-16-adet-1.svg",
+        "alt": "Prisma Hydration Stick Üzüm Buzu 16 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-uzum-buzu-16-adet-2.svg",
+        "alt": "Prisma Hydration Stick Üzüm Buzu 16 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-uzum-buzu-16-adet-3.svg",
+        "alt": "Prisma Hydration Stick Üzüm Buzu 16 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 549,
+        "listPrice": 549,
+        "stock": 21
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "barcode": "8691000221732",
+    "salesRank": 932,
+    "createdAt": "2026-03-02T09:00:00.000Z"
+  },
+  {
+    "id": "p030",
+    "slug": "prisma-hydration-stick-tropik-firtina-16-adet",
+    "name": "Prisma Hydration Stick Tropik Fırtına 16 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Tropik Fırtına aromalı Prisma Hydration Stick. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hydration-stick-tropik-firtina-16-adet-1.svg",
+        "alt": "Prisma Hydration Stick Tropik Fırtına 16 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-tropik-firtina-16-adet-2.svg",
+        "alt": "Prisma Hydration Stick Tropik Fırtına 16 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hydration-stick-tropik-firtina-16-adet-3.svg",
+        "alt": "Prisma Hydration Stick Tropik Fırtına 16 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 549,
+        "listPrice": 549,
+        "stock": 54
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "barcode": "8691000229651",
+    "salesRank": 947,
+    "createdAt": "2026-03-04T09:00:00.000Z"
+  },
+  {
+    "id": "p031",
+    "slug": "zirvefit-isotonic-toz-portakal-mango",
+    "name": "Zirvefit Isotonic Toz Portakal Mango",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Portakal Mango aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-portakal-mango-1.svg",
+        "alt": "Zirvefit Isotonic Toz Portakal Mango"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-portakal-mango-2.svg",
+        "alt": "Zirvefit Isotonic Toz Portakal Mango, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-portakal-mango-3.svg",
+        "alt": "Zirvefit Isotonic Toz Portakal Mango, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 689,
+        "listPrice": 689,
+        "stock": 23
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1240,
+        "listPrice": 1240,
+        "stock": 11
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000237570",
+    "salesRank": 350,
+    "createdAt": "2026-03-06T09:00:00.000Z"
+  },
+  {
+    "id": "p032",
+    "slug": "zirvefit-isotonic-toz-yesil-elma",
+    "name": "Zirvefit Isotonic Toz Yeşil Elma",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Yeşil Elma aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-yesil-elma-1.svg",
+        "alt": "Zirvefit Isotonic Toz Yeşil Elma"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-yesil-elma-2.svg",
+        "alt": "Zirvefit Isotonic Toz Yeşil Elma, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-yesil-elma-3.svg",
+        "alt": "Zirvefit Isotonic Toz Yeşil Elma, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 689,
+        "listPrice": 689,
+        "stock": 52
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1240,
+        "listPrice": 1240,
+        "stock": 14
+      }
+    ],
+    "rating": 4.56,
+    "reviewCount": 9,
+    "barcode": "8691000245489",
+    "salesRank": 681,
+    "createdAt": "2026-03-08T09:00:00.000Z"
+  },
+  {
+    "id": "p033",
+    "slug": "zirvefit-isotonic-toz-mavi-serinlik",
+    "name": "Zirvefit Isotonic Toz Mavi Serinlik",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Mavi Serinlik aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-mavi-serinlik-1.svg",
+        "alt": "Zirvefit Isotonic Toz Mavi Serinlik"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-mavi-serinlik-2.svg",
+        "alt": "Zirvefit Isotonic Toz Mavi Serinlik, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-mavi-serinlik-3.svg",
+        "alt": "Zirvefit Isotonic Toz Mavi Serinlik, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 689,
+        "listPrice": 689,
+        "stock": 17
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1240,
+        "listPrice": 1240,
+        "stock": 5
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 9,
+    "barcode": "8691000253408",
+    "salesRank": 501,
+    "createdAt": "2026-03-10T09:00:00.000Z"
+  },
+  {
+    "id": "p034",
+    "slug": "zirvefit-isotonic-toz-visne-kola",
+    "name": "Zirvefit Isotonic Toz Vişne Kola",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Vişne Kola aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-visne-kola-1.svg",
+        "alt": "Zirvefit Isotonic Toz Vişne Kola"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-visne-kola-2.svg",
+        "alt": "Zirvefit Isotonic Toz Vişne Kola, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-visne-kola-3.svg",
+        "alt": "Zirvefit Isotonic Toz Vişne Kola, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 517,
+        "listPrice": 689,
+        "stock": 39
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 930,
+        "listPrice": 1240,
+        "stock": 58
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000261327",
+    "salesRank": 354,
+    "createdAt": "2026-03-12T09:00:00.000Z"
+  },
+  {
+    "id": "p035",
+    "slug": "zirvefit-isotonic-toz-nane-limon",
+    "name": "Zirvefit Isotonic Toz Nane Limon",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Nane Limon aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-nane-limon-1.svg",
+        "alt": "Zirvefit Isotonic Toz Nane Limon"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-nane-limon-2.svg",
+        "alt": "Zirvefit Isotonic Toz Nane Limon, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-nane-limon-3.svg",
+        "alt": "Zirvefit Isotonic Toz Nane Limon, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 689,
+        "listPrice": 689,
+        "stock": 57
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1240,
+        "listPrice": 1240,
+        "stock": 32
+      }
+    ],
+    "rating": 3.57,
+    "reviewCount": 7,
+    "barcode": "8691000269246",
+    "salesRank": 863,
+    "createdAt": "2026-03-14T09:00:00.000Z"
+  },
+  {
+    "id": "p036",
+    "slug": "zirvefit-isotonic-toz-seftali",
+    "name": "Zirvefit Isotonic Toz Şeftali",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "toz-icecekler",
+    "categoryName": "Toz İçecekler",
+    "description": [
+      "Şeftali aromalı Zirvefit Isotonic Toz. Suyla karıştırılan hidrasyon ve performans tozları.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-seftali-1.svg",
+        "alt": "Zirvefit Isotonic Toz Şeftali"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-seftali-2.svg",
+        "alt": "Zirvefit Isotonic Toz Şeftali, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-isotonic-toz-seftali-3.svg",
+        "alt": "Zirvefit Isotonic Toz Şeftali, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 689,
+        "listPrice": 689,
+        "stock": 5
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1240,
+        "listPrice": 1240,
+        "stock": 35
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 7,
+    "barcode": "8691000277165",
+    "salesRank": 222,
+    "createdAt": "2026-03-16T09:00:00.000Z"
+  },
+  {
+    "id": "p037",
+    "slug": "solvia-elektrolit-limon-misket-20-tablet",
+    "name": "Solvia Elektrolit Limon Misket 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Limon Misket aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-limon-misket-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Limon Misket 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-limon-misket-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Limon Misket 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-limon-misket-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Limon Misket 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 135,
+        "listPrice": 159,
+        "stock": 35
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 385,
+        "listPrice": 453,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 621,
+        "listPrice": 731,
+        "stock": 36
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1420,
+        "listPrice": 1670,
+        "stock": 37
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 5,
+    "barcode": "8691000285084",
+    "salesRank": 182,
+    "createdAt": "2026-03-18T09:00:00.000Z"
+  },
+  {
+    "id": "p038",
+    "slug": "solvia-elektrolit-portakal-mango-20-tablet",
+    "name": "Solvia Elektrolit Portakal Mango 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Portakal Mango aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-portakal-mango-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Portakal Mango 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-portakal-mango-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Portakal Mango 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-portakal-mango-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Portakal Mango 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 127,
+        "listPrice": 159,
+        "stock": 54
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 362,
+        "listPrice": 453,
+        "stock": 25
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 585,
+        "listPrice": 731,
+        "stock": 56
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1336,
+        "listPrice": 1670,
+        "stock": 25
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 6,
+    "barcode": "8691000293003",
+    "salesRank": 382,
+    "createdAt": "2026-03-20T09:00:00.000Z"
+  },
+  {
+    "id": "p039",
+    "slug": "solvia-elektrolit-yaban-mersini-20-tablet",
+    "name": "Solvia Elektrolit Yaban Mersini 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Yaban Mersini aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-yaban-mersini-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Yaban Mersini 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-yaban-mersini-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Yaban Mersini 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-yaban-mersini-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Yaban Mersini 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 159,
+        "listPrice": 159,
+        "stock": 39
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 453,
+        "listPrice": 453,
+        "stock": 7
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 731,
+        "listPrice": 731,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1670,
+        "listPrice": 1670,
+        "stock": 33
+      }
+    ],
+    "rating": 4.67,
+    "reviewCount": 3,
+    "barcode": "8691000300922",
+    "salesRank": 283,
+    "createdAt": "2026-03-22T09:00:00.000Z"
+  },
+  {
+    "id": "p040",
+    "slug": "solvia-elektrolit-cilek-karpuz-20-tablet",
+    "name": "Solvia Elektrolit Çilek Karpuz 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Çilek Karpuz aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-cilek-karpuz-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Çilek Karpuz 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-cilek-karpuz-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Çilek Karpuz 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-cilek-karpuz-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Çilek Karpuz 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 111,
+        "listPrice": 159,
+        "stock": 48
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 317,
+        "listPrice": 453,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 512,
+        "listPrice": 731,
+        "stock": 41
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1169,
+        "listPrice": 1670,
+        "stock": 10
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "barcode": "8691000308841",
+    "salesRank": 449,
+    "createdAt": "2026-03-24T09:00:00.000Z"
+  },
+  {
+    "id": "p041",
+    "slug": "solvia-elektrolit-nane-limon-20-tablet",
+    "name": "Solvia Elektrolit Nane Limon 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Nane Limon aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-nane-limon-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Nane Limon 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-nane-limon-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Nane Limon 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-nane-limon-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Nane Limon 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 159,
+        "listPrice": 159,
+        "stock": 31
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 453,
+        "listPrice": 453,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 731,
+        "listPrice": 731,
+        "stock": 46
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1670,
+        "listPrice": 1670,
+        "stock": 45
+      }
+    ],
+    "rating": 4.56,
+    "reviewCount": 9,
+    "barcode": "8691000316760",
+    "salesRank": 837,
+    "createdAt": "2026-03-26T09:00:00.000Z"
+  },
+  {
+    "id": "p042",
+    "slug": "solvia-elektrolit-uzum-buzu-20-tablet",
+    "name": "Solvia Elektrolit Üzüm Buzu 20 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Üzüm Buzu aromalı Solvia Elektrolit. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-elektrolit-uzum-buzu-20-tablet-1.svg",
+        "alt": "Solvia Elektrolit Üzüm Buzu 20 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-uzum-buzu-20-tablet-2.svg",
+        "alt": "Solvia Elektrolit Üzüm Buzu 20 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-elektrolit-uzum-buzu-20-tablet-3.svg",
+        "alt": "Solvia Elektrolit Üzüm Buzu 20 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 159,
+        "listPrice": 159,
+        "stock": 15
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 453,
+        "listPrice": 453,
+        "stock": 12
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 731,
+        "listPrice": 731,
+        "stock": 56
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1670,
+        "listPrice": 1670,
+        "stock": 38
+      }
+    ],
+    "rating": 4.43,
+    "reviewCount": 7,
+    "barcode": "8691000324679",
+    "salesRank": 503,
+    "createdAt": "2026-03-28T09:00:00.000Z"
+  },
+  {
+    "id": "p043",
+    "slug": "solvia-vitamin-c-seftali-15-tablet",
+    "name": "Solvia Vitamin C Şeftali 15 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Şeftali aromalı Solvia Vitamin C. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-vitamin-c-seftali-15-tablet-1.svg",
+        "alt": "Solvia Vitamin C Şeftali 15 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-seftali-15-tablet-2.svg",
+        "alt": "Solvia Vitamin C Şeftali 15 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-seftali-15-tablet-3.svg",
+        "alt": "Solvia Vitamin C Şeftali 15 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 139,
+        "listPrice": 139,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 396,
+        "listPrice": 396,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 639,
+        "listPrice": 639,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1460,
+        "listPrice": 1460,
+        "stock": 0
+      }
+    ],
+    "rating": 4.44,
+    "reviewCount": 9,
+    "barcode": "8691000332598",
+    "salesRank": 882,
+    "createdAt": "2026-03-30T09:00:00.000Z"
+  },
+  {
+    "id": "p044",
+    "slug": "solvia-vitamin-c-yesil-elma-15-tablet",
+    "name": "Solvia Vitamin C Yeşil Elma 15 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Yeşil Elma aromalı Solvia Vitamin C. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-vitamin-c-yesil-elma-15-tablet-1.svg",
+        "alt": "Solvia Vitamin C Yeşil Elma 15 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-yesil-elma-15-tablet-2.svg",
+        "alt": "Solvia Vitamin C Yeşil Elma 15 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-yesil-elma-15-tablet-3.svg",
+        "alt": "Solvia Vitamin C Yeşil Elma 15 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 139,
+        "listPrice": 139,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 396,
+        "listPrice": 396,
+        "stock": 17
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 639,
+        "listPrice": 639,
+        "stock": 27
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1460,
+        "listPrice": 1460,
+        "stock": 12
+      }
+    ],
+    "rating": 4.75,
+    "reviewCount": 8,
+    "barcode": "8691000340517",
+    "salesRank": 429,
+    "createdAt": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "id": "p045",
+    "slug": "solvia-vitamin-c-tropik-firtina-15-tablet",
+    "name": "Solvia Vitamin C Tropik Fırtına 15 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Tropik Fırtına aromalı Solvia Vitamin C. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-vitamin-c-tropik-firtina-15-tablet-1.svg",
+        "alt": "Solvia Vitamin C Tropik Fırtına 15 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-tropik-firtina-15-tablet-2.svg",
+        "alt": "Solvia Vitamin C Tropik Fırtına 15 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-tropik-firtina-15-tablet-3.svg",
+        "alt": "Solvia Vitamin C Tropik Fırtına 15 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 139,
+        "listPrice": 139,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 396,
+        "listPrice": 396,
+        "stock": 58
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 639,
+        "listPrice": 639,
+        "stock": 23
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1460,
+        "listPrice": 1460,
+        "stock": 31
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000348436",
+    "salesRank": 18,
+    "createdAt": "2026-04-03T09:00:00.000Z"
+  },
+  {
+    "id": "p046",
+    "slug": "solvia-vitamin-c-mavi-serinlik-15-tablet",
+    "name": "Solvia Vitamin C Mavi Serinlik 15 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Mavi Serinlik aromalı Solvia Vitamin C. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-vitamin-c-mavi-serinlik-15-tablet-1.svg",
+        "alt": "Solvia Vitamin C Mavi Serinlik 15 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-mavi-serinlik-15-tablet-2.svg",
+        "alt": "Solvia Vitamin C Mavi Serinlik 15 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-mavi-serinlik-15-tablet-3.svg",
+        "alt": "Solvia Vitamin C Mavi Serinlik 15 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 139,
+        "listPrice": 139,
+        "stock": 47
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 396,
+        "listPrice": 396,
+        "stock": 22
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 639,
+        "listPrice": 639,
+        "stock": 25
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1460,
+        "listPrice": 1460,
+        "stock": 22
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 4,
+    "barcode": "8691000356355",
+    "salesRank": 148,
+    "createdAt": "2026-04-05T09:00:00.000Z"
+  },
+  {
+    "id": "p047",
+    "slug": "solvia-vitamin-c-visne-kola-15-tablet",
+    "name": "Solvia Vitamin C Vişne Kola 15 Tablet",
+    "brandSlug": "solvia",
+    "brandName": "SOLVIA",
+    "categorySlug": "elektrolit-tabletleri",
+    "categoryName": "Elektrolit Tabletleri",
+    "description": [
+      "Vişne Kola aromalı Solvia Vitamin C. Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/solvia-vitamin-c-visne-kola-15-tablet-1.svg",
+        "alt": "Solvia Vitamin C Vişne Kola 15 Tablet"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-visne-kola-15-tablet-2.svg",
+        "alt": "Solvia Vitamin C Vişne Kola 15 Tablet, yakın plan"
+      },
+      {
+        "src": "/images/products/solvia-vitamin-c-visne-kola-15-tablet-3.svg",
+        "alt": "Solvia Vitamin C Vişne Kola 15 Tablet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 139,
+        "listPrice": 139,
+        "stock": 52
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 396,
+        "listPrice": 396,
+        "stock": 44
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 639,
+        "listPrice": 639,
+        "stock": 7
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1460,
+        "listPrice": 1460,
+        "stock": 27
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000364274",
+    "salesRank": 327,
+    "createdAt": "2026-04-07T09:00:00.000Z"
+  },
+  {
+    "id": "p048",
+    "slug": "kinetra-protein-shake-cikolata-330-ml",
+    "name": "Kinetra Protein Shake Çikolata 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Çikolata aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-cikolata-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Çikolata 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-cikolata-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Çikolata 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-cikolata-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Çikolata 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 99,
+        "listPrice": 99,
+        "stock": 9
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 282,
+        "listPrice": 282,
+        "stock": 18
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 455,
+        "listPrice": 455,
+        "stock": 20
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1040,
+        "listPrice": 1040,
+        "stock": 6
+      }
+    ],
+    "rating": 4.86,
+    "reviewCount": 7,
+    "barcode": "8691000372193",
+    "salesRank": 81,
+    "createdAt": "2026-04-09T09:00:00.000Z"
+  },
+  {
+    "id": "p049",
+    "slug": "kinetra-protein-shake-vanilya-330-ml",
+    "name": "Kinetra Protein Shake Vanilya 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Vanilya aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-vanilya-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Vanilya 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-vanilya-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Vanilya 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-vanilya-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Vanilya 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 94,
+        "listPrice": 99,
+        "stock": 53
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 268,
+        "listPrice": 282,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 432,
+        "listPrice": 455,
+        "stock": 57
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 988,
+        "listPrice": 1040,
+        "stock": 0
+      }
+    ],
+    "rating": 4.56,
+    "reviewCount": 9,
+    "barcode": "8691000380112",
+    "salesRank": 390,
+    "createdAt": "2026-04-11T09:00:00.000Z"
+  },
+  {
+    "id": "p050",
+    "slug": "kinetra-protein-shake-kahve-330-ml",
+    "name": "Kinetra Protein Shake Kahve 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Kahve aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-kahve-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Kahve 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-kahve-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Kahve 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-kahve-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Kahve 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 89,
+        "listPrice": 99,
+        "stock": 44
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 254,
+        "listPrice": 282,
+        "stock": 8
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 410,
+        "listPrice": 455,
+        "stock": 20
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 936,
+        "listPrice": 1040,
+        "stock": 0
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 4,
+    "barcode": "8691000388031",
+    "salesRank": 464,
+    "createdAt": "2026-04-13T09:00:00.000Z"
+  },
+  {
+    "id": "p051",
+    "slug": "kinetra-protein-shake-cilek-karpuz-330-ml",
+    "name": "Kinetra Protein Shake Çilek Karpuz 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Çilek Karpuz aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-cilek-karpuz-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Çilek Karpuz 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-cilek-karpuz-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Çilek Karpuz 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-cilek-karpuz-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Çilek Karpuz 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 99,
+        "listPrice": 99,
+        "stock": 37
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 282,
+        "listPrice": 282,
+        "stock": 52
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 455,
+        "listPrice": 455,
+        "stock": 46
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1040,
+        "listPrice": 1040,
+        "stock": 54
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "barcode": "8691000395950",
+    "salesRank": 575,
+    "createdAt": "2026-04-15T09:00:00.000Z"
+  },
+  {
+    "id": "p052",
+    "slug": "kinetra-protein-shake-hindistan-cevizi-330-ml",
+    "name": "Kinetra Protein Shake Hindistan Cevizi 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Hindistan Cevizi aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-hindistan-cevizi-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Hindistan Cevizi 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-hindistan-cevizi-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Hindistan Cevizi 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-hindistan-cevizi-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Hindistan Cevizi 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 99,
+        "listPrice": 99,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 282,
+        "listPrice": 282,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 455,
+        "listPrice": 455,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1040,
+        "listPrice": 1040,
+        "stock": 0
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "barcode": "8691000403869",
+    "salesRank": 642,
+    "createdAt": "2026-04-17T09:00:00.000Z"
+  },
+  {
+    "id": "p053",
+    "slug": "kinetra-protein-shake-fistik-ezmesi-330-ml",
+    "name": "Kinetra Protein Shake Fıstık Ezmesi 330 ml",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Fıstık Ezmesi aromalı Kinetra Protein Shake. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-protein-shake-fistik-ezmesi-330-ml-1.svg",
+        "alt": "Kinetra Protein Shake Fıstık Ezmesi 330 ml"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-fistik-ezmesi-330-ml-2.svg",
+        "alt": "Kinetra Protein Shake Fıstık Ezmesi 330 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-protein-shake-fistik-ezmesi-330-ml-3.svg",
+        "alt": "Kinetra Protein Shake Fıstık Ezmesi 330 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 99,
+        "listPrice": 99,
+        "stock": 33
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 282,
+        "listPrice": 282,
+        "stock": 25
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 455,
+        "listPrice": 455,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 1040,
+        "listPrice": 1040,
+        "stock": 25
+      }
+    ],
+    "rating": 3.67,
+    "reviewCount": 6,
+    "barcode": "8691000411788",
+    "salesRank": 131,
+    "createdAt": "2026-04-19T09:00:00.000Z"
+  },
+  {
+    "id": "p054",
+    "slug": "kinetra-whey-cikolata",
+    "name": "Kinetra Whey Çikolata",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Çikolata aromalı Kinetra Whey. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-whey-cikolata-1.svg",
+        "alt": "Kinetra Whey Çikolata"
+      },
+      {
+        "src": "/images/products/kinetra-whey-cikolata-2.svg",
+        "alt": "Kinetra Whey Çikolata, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-whey-cikolata-3.svg",
+        "alt": "Kinetra Whey Çikolata, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 1274,
+        "listPrice": 1499,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 2293,
+        "listPrice": 2698,
+        "stock": 0
+      }
+    ],
+    "rating": 3.89,
+    "reviewCount": 9,
+    "barcode": "8691000419707",
+    "salesRank": 714,
+    "createdAt": "2026-04-21T09:00:00.000Z"
+  },
+  {
+    "id": "p055",
+    "slug": "kinetra-whey-vanilya",
+    "name": "Kinetra Whey Vanilya",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Vanilya aromalı Kinetra Whey. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-whey-vanilya-1.svg",
+        "alt": "Kinetra Whey Vanilya"
+      },
+      {
+        "src": "/images/products/kinetra-whey-vanilya-2.svg",
+        "alt": "Kinetra Whey Vanilya, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-whey-vanilya-3.svg",
+        "alt": "Kinetra Whey Vanilya, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 1049,
+        "listPrice": 1499,
+        "stock": 56
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1889,
+        "listPrice": 2698,
+        "stock": 21
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 3,
+    "barcode": "8691000427626",
+    "salesRank": 378,
+    "createdAt": "2026-04-23T09:00:00.000Z"
+  },
+  {
+    "id": "p056",
+    "slug": "kinetra-whey-kahve",
+    "name": "Kinetra Whey Kahve",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Kahve aromalı Kinetra Whey. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-whey-kahve-1.svg",
+        "alt": "Kinetra Whey Kahve"
+      },
+      {
+        "src": "/images/products/kinetra-whey-kahve-2.svg",
+        "alt": "Kinetra Whey Kahve, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-whey-kahve-3.svg",
+        "alt": "Kinetra Whey Kahve, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 1499,
+        "listPrice": 1499,
+        "stock": 49
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 2698,
+        "listPrice": 2698,
+        "stock": 57
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000435545",
+    "salesRank": 968,
+    "createdAt": "2026-04-25T09:00:00.000Z"
+  },
+  {
+    "id": "p057",
+    "slug": "kinetra-whey-yaban-mersini",
+    "name": "Kinetra Whey Yaban Mersini",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Yaban Mersini aromalı Kinetra Whey. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-whey-yaban-mersini-1.svg",
+        "alt": "Kinetra Whey Yaban Mersini"
+      },
+      {
+        "src": "/images/products/kinetra-whey-yaban-mersini-2.svg",
+        "alt": "Kinetra Whey Yaban Mersini, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-whey-yaban-mersini-3.svg",
+        "alt": "Kinetra Whey Yaban Mersini, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 1274,
+        "listPrice": 1499,
+        "stock": 56
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 2293,
+        "listPrice": 2698,
+        "stock": 21
+      }
+    ],
+    "rating": 4.17,
+    "reviewCount": 6,
+    "barcode": "8691000443464",
+    "salesRank": 308,
+    "createdAt": "2026-04-27T09:00:00.000Z"
+  },
+  {
+    "id": "p058",
+    "slug": "kinetra-whey-fistik-ezmesi",
+    "name": "Kinetra Whey Fıstık Ezmesi",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-icecekleri",
+    "categoryName": "Protein İçecekleri",
+    "description": [
+      "Fıstık Ezmesi aromalı Kinetra Whey. İçime hazır, yüksek proteinli sütlü içecekler.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-whey-fistik-ezmesi-1.svg",
+        "alt": "Kinetra Whey Fıstık Ezmesi"
+      },
+      {
+        "src": "/images/products/kinetra-whey-fistik-ezmesi-2.svg",
+        "alt": "Kinetra Whey Fıstık Ezmesi, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-whey-fistik-ezmesi-3.svg",
+        "alt": "Kinetra Whey Fıstık Ezmesi, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Ağırlık",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "500 g",
+        "price": 1049,
+        "listPrice": 1499,
+        "stock": 20
+      },
+      {
+        "id": "v2",
+        "label": "1000 g",
+        "price": 1889,
+        "listPrice": 2698,
+        "stock": 14
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 5,
+    "barcode": "8691000451383",
+    "salesRank": 497,
+    "createdAt": "2026-04-29T09:00:00.000Z"
+  },
+  {
+    "id": "p059",
+    "slug": "zirvefit-protein-bar-cikolata-50-g",
+    "name": "Zirvefit Protein Bar Çikolata 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Çikolata aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-cikolata-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Çikolata 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-cikolata-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Çikolata 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-cikolata-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Çikolata 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 64,
+        "listPrice": 64,
+        "stock": 27
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 182,
+        "listPrice": 182,
+        "stock": 17
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 294,
+        "listPrice": 294,
+        "stock": 33
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 672,
+        "listPrice": 672,
+        "stock": 24
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "barcode": "8691000459302",
+    "salesRank": 185,
+    "createdAt": "2026-05-01T09:00:00.000Z"
+  },
+  {
+    "id": "p060",
+    "slug": "zirvefit-protein-bar-fistik-ezmesi-50-g",
+    "name": "Zirvefit Protein Bar Fıstık Ezmesi 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Fıstık Ezmesi aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-fistik-ezmesi-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Fıstık Ezmesi 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-fistik-ezmesi-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Fıstık Ezmesi 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-fistik-ezmesi-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Fıstık Ezmesi 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 64,
+        "listPrice": 64,
+        "stock": 37
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 182,
+        "listPrice": 182,
+        "stock": 54
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 294,
+        "listPrice": 294,
+        "stock": 12
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 672,
+        "listPrice": 672,
+        "stock": 16
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 3,
+    "barcode": "8691000467221",
+    "salesRank": 78,
+    "createdAt": "2026-05-03T09:00:00.000Z"
+  },
+  {
+    "id": "p061",
+    "slug": "zirvefit-protein-bar-hindistan-cevizi-50-g",
+    "name": "Zirvefit Protein Bar Hindistan Cevizi 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Hindistan Cevizi aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-hindistan-cevizi-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Hindistan Cevizi 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-hindistan-cevizi-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Hindistan Cevizi 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-hindistan-cevizi-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Hindistan Cevizi 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 64,
+        "listPrice": 64,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 182,
+        "listPrice": 182,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 294,
+        "listPrice": 294,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 672,
+        "listPrice": 672,
+        "stock": 0
+      }
+    ],
+    "rating": 4.14,
+    "reviewCount": 7,
+    "barcode": "8691000475140",
+    "salesRank": 424,
+    "createdAt": "2026-05-05T09:00:00.000Z"
+  },
+  {
+    "id": "p062",
+    "slug": "zirvefit-protein-bar-yaban-mersini-50-g",
+    "name": "Zirvefit Protein Bar Yaban Mersini 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Yaban Mersini aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-yaban-mersini-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Yaban Mersini 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-yaban-mersini-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Yaban Mersini 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-yaban-mersini-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Yaban Mersini 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 45,
+        "listPrice": 64,
+        "stock": 9
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 127,
+        "listPrice": 182,
+        "stock": 46
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 206,
+        "listPrice": 294,
+        "stock": 28
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 470,
+        "listPrice": 672,
+        "stock": 40
+      }
+    ],
+    "rating": 4.63,
+    "reviewCount": 8,
+    "barcode": "8691000483059",
+    "salesRank": 479,
+    "createdAt": "2026-05-07T09:00:00.000Z"
+  },
+  {
+    "id": "p063",
+    "slug": "zirvefit-protein-bar-kahve-50-g",
+    "name": "Zirvefit Protein Bar Kahve 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Kahve aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-kahve-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Kahve 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-kahve-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Kahve 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-kahve-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Kahve 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 64,
+        "listPrice": 64,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 182,
+        "listPrice": 182,
+        "stock": 33
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 294,
+        "listPrice": 294,
+        "stock": 29
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 672,
+        "listPrice": 672,
+        "stock": 26
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 6,
+    "barcode": "8691000490978",
+    "salesRank": 745,
+    "createdAt": "2026-05-09T09:00:00.000Z"
+  },
+  {
+    "id": "p064",
+    "slug": "zirvefit-protein-bar-vanilya-50-g",
+    "name": "Zirvefit Protein Bar Vanilya 50 g",
+    "brandSlug": "zirvefit",
+    "brandName": "ZIRVEFIT",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Vanilya aromalı Zirvefit Protein Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/zirvefit-protein-bar-vanilya-50-g-1.svg",
+        "alt": "Zirvefit Protein Bar Vanilya 50 g"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-vanilya-50-g-2.svg",
+        "alt": "Zirvefit Protein Bar Vanilya 50 g, yakın plan"
+      },
+      {
+        "src": "/images/products/zirvefit-protein-bar-vanilya-50-g-3.svg",
+        "alt": "Zirvefit Protein Bar Vanilya 50 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 64,
+        "listPrice": 64,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 182,
+        "listPrice": 182,
+        "stock": 44
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 294,
+        "listPrice": 294,
+        "stock": 4
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 672,
+        "listPrice": 672,
+        "stock": 15
+      }
+    ],
+    "rating": 4.13,
+    "reviewCount": 8,
+    "barcode": "8691000498897",
+    "salesRank": 653,
+    "createdAt": "2026-05-11T09:00:00.000Z"
+  },
+  {
+    "id": "p065",
+    "slug": "kinetra-crisp-bar-cikolata-40-g",
+    "name": "Kinetra Crisp Bar Çikolata 40 g",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Çikolata aromalı Kinetra Crisp Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-crisp-bar-cikolata-40-g-1.svg",
+        "alt": "Kinetra Crisp Bar Çikolata 40 g"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-cikolata-40-g-2.svg",
+        "alt": "Kinetra Crisp Bar Çikolata 40 g, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-cikolata-40-g-3.svg",
+        "alt": "Kinetra Crisp Bar Çikolata 40 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 54,
+        "listPrice": 54,
+        "stock": 42
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 154,
+        "listPrice": 154,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 248,
+        "listPrice": 248,
+        "stock": 22
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 567,
+        "listPrice": 567,
+        "stock": 0
+      }
+    ],
+    "rating": 4.75,
+    "reviewCount": 4,
+    "barcode": "8691000506816",
+    "salesRank": 277,
+    "createdAt": "2026-05-13T09:00:00.000Z"
+  },
+  {
+    "id": "p066",
+    "slug": "kinetra-crisp-bar-cilek-karpuz-40-g",
+    "name": "Kinetra Crisp Bar Çilek Karpuz 40 g",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Çilek Karpuz aromalı Kinetra Crisp Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-crisp-bar-cilek-karpuz-40-g-1.svg",
+        "alt": "Kinetra Crisp Bar Çilek Karpuz 40 g"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-cilek-karpuz-40-g-2.svg",
+        "alt": "Kinetra Crisp Bar Çilek Karpuz 40 g, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-cilek-karpuz-40-g-3.svg",
+        "alt": "Kinetra Crisp Bar Çilek Karpuz 40 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 54,
+        "listPrice": 54,
+        "stock": 43
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 154,
+        "listPrice": 154,
+        "stock": 52
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 248,
+        "listPrice": 248,
+        "stock": 19
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 567,
+        "listPrice": 567,
+        "stock": 33
+      }
+    ],
+    "rating": 4.67,
+    "reviewCount": 9,
+    "barcode": "8691000514735",
+    "salesRank": 944,
+    "createdAt": "2026-05-15T09:00:00.000Z"
+  },
+  {
+    "id": "p067",
+    "slug": "kinetra-crisp-bar-vanilya-40-g",
+    "name": "Kinetra Crisp Bar Vanilya 40 g",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Vanilya aromalı Kinetra Crisp Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-crisp-bar-vanilya-40-g-1.svg",
+        "alt": "Kinetra Crisp Bar Vanilya 40 g"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-vanilya-40-g-2.svg",
+        "alt": "Kinetra Crisp Bar Vanilya 40 g, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-vanilya-40-g-3.svg",
+        "alt": "Kinetra Crisp Bar Vanilya 40 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 54,
+        "listPrice": 54,
+        "stock": 8
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 154,
+        "listPrice": 154,
+        "stock": 32
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 248,
+        "listPrice": 248,
+        "stock": 51
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 567,
+        "listPrice": 567,
+        "stock": 58
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000522654",
+    "salesRank": 722,
+    "createdAt": "2026-05-17T09:00:00.000Z"
+  },
+  {
+    "id": "p068",
+    "slug": "kinetra-crisp-bar-seftali-40-g",
+    "name": "Kinetra Crisp Bar Şeftali 40 g",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Şeftali aromalı Kinetra Crisp Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-crisp-bar-seftali-40-g-1.svg",
+        "alt": "Kinetra Crisp Bar Şeftali 40 g"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-seftali-40-g-2.svg",
+        "alt": "Kinetra Crisp Bar Şeftali 40 g, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-seftali-40-g-3.svg",
+        "alt": "Kinetra Crisp Bar Şeftali 40 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 38,
+        "listPrice": 54,
+        "stock": 58
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 108,
+        "listPrice": 154,
+        "stock": 22
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 174,
+        "listPrice": 248,
+        "stock": 55
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 397,
+        "listPrice": 567,
+        "stock": 56
+      }
+    ],
+    "rating": 4.63,
+    "reviewCount": 8,
+    "barcode": "8691000530573",
+    "salesRank": 500,
+    "createdAt": "2026-05-19T09:00:00.000Z"
+  },
+  {
+    "id": "p069",
+    "slug": "kinetra-crisp-bar-portakal-mango-40-g",
+    "name": "Kinetra Crisp Bar Portakal Mango 40 g",
+    "brandSlug": "kinetra",
+    "brandName": "KINETRA",
+    "categorySlug": "protein-barlar",
+    "categoryName": "Protein Barlar",
+    "description": [
+      "Portakal Mango aromalı Kinetra Crisp Bar. Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/kinetra-crisp-bar-portakal-mango-40-g-1.svg",
+        "alt": "Kinetra Crisp Bar Portakal Mango 40 g"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-portakal-mango-40-g-2.svg",
+        "alt": "Kinetra Crisp Bar Portakal Mango 40 g, yakın plan"
+      },
+      {
+        "src": "/images/products/kinetra-crisp-bar-portakal-mango-40-g-3.svg",
+        "alt": "Kinetra Crisp Bar Portakal Mango 40 g, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 54,
+        "listPrice": 54,
+        "stock": 9
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 154,
+        "listPrice": 154,
+        "stock": 20
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 248,
+        "listPrice": 248,
+        "stock": 58
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 567,
+        "listPrice": 567,
+        "stock": 59
+      }
+    ],
+    "rating": 4.25,
+    "reviewCount": 4,
+    "barcode": "8691000538492",
+    "salesRank": 668,
+    "createdAt": "2026-05-21T09:00:00.000Z"
+  },
+  {
+    "id": "p070",
+    "slug": "akuva-vitaminli-su-nane-limon-500-ml",
+    "name": "Akuva Vitaminli Su Nane Limon 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Nane Limon aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-nane-limon-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Nane Limon 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-nane-limon-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Nane Limon 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-nane-limon-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Nane Limon 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 43,
+        "listPrice": 45,
+        "stock": 58
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 122,
+        "listPrice": 128,
+        "stock": 6
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 197,
+        "listPrice": 207,
+        "stock": 22
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 449,
+        "listPrice": 473,
+        "stock": 11
+      }
+    ],
+    "rating": 4.75,
+    "reviewCount": 4,
+    "barcode": "8691000546411",
+    "salesRank": 214,
+    "createdAt": "2026-05-23T09:00:00.000Z"
+  },
+  {
+    "id": "p071",
+    "slug": "akuva-vitaminli-su-yaban-mersini-500-ml",
+    "name": "Akuva Vitaminli Su Yaban Mersini 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Yaban Mersini aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-yaban-mersini-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Yaban Mersini 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-yaban-mersini-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Yaban Mersini 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-yaban-mersini-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Yaban Mersini 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 34,
+        "listPrice": 45,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 96,
+        "listPrice": 128,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 155,
+        "listPrice": 207,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 355,
+        "listPrice": 473,
+        "stock": 0
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 3,
+    "barcode": "8691000554330",
+    "salesRank": 846,
+    "createdAt": "2026-05-25T09:00:00.000Z"
+  },
+  {
+    "id": "p072",
+    "slug": "akuva-vitaminli-su-seftali-500-ml",
+    "name": "Akuva Vitaminli Su Şeftali 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Şeftali aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-seftali-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Şeftali 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-seftali-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Şeftali 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-seftali-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Şeftali 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 45,
+        "listPrice": 45,
+        "stock": 26
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 128,
+        "listPrice": 128,
+        "stock": 48
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 207,
+        "listPrice": 207,
+        "stock": 15
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 473,
+        "listPrice": 473,
+        "stock": 57
+      }
+    ],
+    "rating": 4.83,
+    "reviewCount": 6,
+    "barcode": "8691000562249",
+    "salesRank": 628,
+    "createdAt": "2026-05-27T09:00:00.000Z"
+  },
+  {
+    "id": "p073",
+    "slug": "akuva-vitaminli-su-yesil-elma-500-ml",
+    "name": "Akuva Vitaminli Su Yeşil Elma 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Yeşil Elma aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-yesil-elma-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Yeşil Elma 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-yesil-elma-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Yeşil Elma 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-yesil-elma-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Yeşil Elma 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 38,
+        "listPrice": 45,
+        "stock": 17
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 109,
+        "listPrice": 128,
+        "stock": 45
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 176,
+        "listPrice": 207,
+        "stock": 20
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 402,
+        "listPrice": 473,
+        "stock": 8
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 7,
+    "barcode": "8691000570168",
+    "salesRank": 962,
+    "createdAt": "2026-05-29T09:00:00.000Z"
+  },
+  {
+    "id": "p074",
+    "slug": "akuva-vitaminli-su-uzum-buzu-500-ml",
+    "name": "Akuva Vitaminli Su Üzüm Buzu 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Üzüm Buzu aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-uzum-buzu-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Üzüm Buzu 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-uzum-buzu-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Üzüm Buzu 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-uzum-buzu-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Üzüm Buzu 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 45,
+        "listPrice": 45,
+        "stock": 17
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 128,
+        "listPrice": 128,
+        "stock": 24
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 207,
+        "listPrice": 207,
+        "stock": 15
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 473,
+        "listPrice": 473,
+        "stock": 0
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "barcode": "8691000578087",
+    "salesRank": 131,
+    "createdAt": "2026-05-31T09:00:00.000Z"
+  },
+  {
+    "id": "p075",
+    "slug": "akuva-vitaminli-su-portakal-mango-500-ml",
+    "name": "Akuva Vitaminli Su Portakal Mango 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Portakal Mango aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-portakal-mango-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Portakal Mango 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-portakal-mango-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Portakal Mango 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-portakal-mango-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Portakal Mango 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 45,
+        "listPrice": 45,
+        "stock": 8
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 128,
+        "listPrice": 128,
+        "stock": 7
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 207,
+        "listPrice": 207,
+        "stock": 31
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 473,
+        "listPrice": 473,
+        "stock": 28
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 5,
+    "barcode": "8691000586006",
+    "salesRank": 822,
+    "createdAt": "2026-06-02T09:00:00.000Z"
+  },
+  {
+    "id": "p076",
+    "slug": "akuva-vitaminli-su-cilek-karpuz-500-ml",
+    "name": "Akuva Vitaminli Su Çilek Karpuz 500 ml",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Çilek Karpuz aromalı Akuva Vitaminli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-vitaminli-su-cilek-karpuz-500-ml-1.svg",
+        "alt": "Akuva Vitaminli Su Çilek Karpuz 500 ml"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-cilek-karpuz-500-ml-2.svg",
+        "alt": "Akuva Vitaminli Su Çilek Karpuz 500 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-vitaminli-su-cilek-karpuz-500-ml-3.svg",
+        "alt": "Akuva Vitaminli Su Çilek Karpuz 500 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 45,
+        "listPrice": 45,
+        "stock": 24
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 128,
+        "listPrice": 128,
+        "stock": 17
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 207,
+        "listPrice": 207,
+        "stock": 0
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 473,
+        "listPrice": 473,
+        "stock": 43
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 5,
+    "barcode": "8691000593925",
+    "salesRank": 649,
+    "createdAt": "2026-06-04T09:00:00.000Z"
+  },
+  {
+    "id": "p077",
+    "slug": "meyvana-meyveli-su-limon-misket-400-ml",
+    "name": "Meyvana Meyveli Su Limon Misket 400 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Limon Misket aromalı Meyvana Meyveli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-meyveli-su-limon-misket-400-ml-1.svg",
+        "alt": "Meyvana Meyveli Su Limon Misket 400 ml"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-limon-misket-400-ml-2.svg",
+        "alt": "Meyvana Meyveli Su Limon Misket 400 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-limon-misket-400-ml-3.svg",
+        "alt": "Meyvana Meyveli Su Limon Misket 400 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 39,
+        "listPrice": 39,
+        "stock": 37
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 111,
+        "listPrice": 111,
+        "stock": 34
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 179,
+        "listPrice": 179,
+        "stock": 51
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 410,
+        "listPrice": 410,
+        "stock": 55
+      }
+    ],
+    "rating": 3.67,
+    "reviewCount": 3,
+    "barcode": "8691000601844",
+    "salesRank": 597,
+    "createdAt": "2026-06-06T09:00:00.000Z"
+  },
+  {
+    "id": "p078",
+    "slug": "meyvana-meyveli-su-mavi-ahududu-400-ml",
+    "name": "Meyvana Meyveli Su Mavi Ahududu 400 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Mavi Ahududu aromalı Meyvana Meyveli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-meyveli-su-mavi-ahududu-400-ml-1.svg",
+        "alt": "Meyvana Meyveli Su Mavi Ahududu 400 ml"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-mavi-ahududu-400-ml-2.svg",
+        "alt": "Meyvana Meyveli Su Mavi Ahududu 400 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-mavi-ahududu-400-ml-3.svg",
+        "alt": "Meyvana Meyveli Su Mavi Ahududu 400 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 39,
+        "listPrice": 39,
+        "stock": 59
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 111,
+        "listPrice": 111,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 179,
+        "listPrice": 179,
+        "stock": 29
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 410,
+        "listPrice": 410,
+        "stock": 16
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000609763",
+    "salesRank": 653,
+    "createdAt": "2026-06-08T09:00:00.000Z"
+  },
+  {
+    "id": "p079",
+    "slug": "meyvana-meyveli-su-tropik-firtina-400-ml",
+    "name": "Meyvana Meyveli Su Tropik Fırtına 400 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Tropik Fırtına aromalı Meyvana Meyveli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-meyveli-su-tropik-firtina-400-ml-1.svg",
+        "alt": "Meyvana Meyveli Su Tropik Fırtına 400 ml"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-tropik-firtina-400-ml-2.svg",
+        "alt": "Meyvana Meyveli Su Tropik Fırtına 400 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-tropik-firtina-400-ml-3.svg",
+        "alt": "Meyvana Meyveli Su Tropik Fırtına 400 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 39,
+        "listPrice": 39,
+        "stock": 18
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 111,
+        "listPrice": 111,
+        "stock": 23
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 179,
+        "listPrice": 179,
+        "stock": 56
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 410,
+        "listPrice": 410,
+        "stock": 20
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "barcode": "8691000617682",
+    "salesRank": 951,
+    "createdAt": "2026-06-10T09:00:00.000Z"
+  },
+  {
+    "id": "p080",
+    "slug": "meyvana-meyveli-su-visne-kola-400-ml",
+    "name": "Meyvana Meyveli Su Vişne Kola 400 ml",
+    "brandSlug": "meyvana",
+    "brandName": "MEYVANA",
+    "categorySlug": "vitaminli-sular",
+    "categoryName": "Vitaminli Sular",
+    "description": [
+      "Vişne Kola aromalı Meyvana Meyveli Su. Şekersiz, hafif aromalı ve vitaminli sular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/meyvana-meyveli-su-visne-kola-400-ml-1.svg",
+        "alt": "Meyvana Meyveli Su Vişne Kola 400 ml"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-visne-kola-400-ml-2.svg",
+        "alt": "Meyvana Meyveli Su Vişne Kola 400 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/meyvana-meyveli-su-visne-kola-400-ml-3.svg",
+        "alt": "Meyvana Meyveli Su Vişne Kola 400 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Miktar",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "1 Adet",
+        "price": 39,
+        "listPrice": 39,
+        "stock": 44
+      },
+      {
+        "id": "v2",
+        "label": "3 Adet",
+        "price": 111,
+        "listPrice": 111,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "5 Adet",
+        "price": 179,
+        "listPrice": 179,
+        "stock": 46
+      },
+      {
+        "id": "v4",
+        "label": "12 Adet",
+        "price": 410,
+        "listPrice": 410,
+        "stock": 57
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "barcode": "8691000625601",
+    "salesRank": 93,
+    "createdAt": "2026-06-12T09:00:00.000Z"
+  },
+  {
+    "id": "p081",
+    "slug": "prisma-hos-geldin-paketi-buzlu-lolipop-3-adet",
+    "name": "Prisma Hoş Geldin Paketi Buzlu Lolipop 3 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Buzlu Lolipop aromalı Prisma Hoş Geldin Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-buzlu-lolipop-3-adet-1.svg",
+        "alt": "Prisma Hoş Geldin Paketi Buzlu Lolipop 3 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-buzlu-lolipop-3-adet-2.svg",
+        "alt": "Prisma Hoş Geldin Paketi Buzlu Lolipop 3 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-buzlu-lolipop-3-adet-3.svg",
+        "alt": "Prisma Hoş Geldin Paketi Buzlu Lolipop 3 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 739,
+        "listPrice": 739,
+        "stock": 13
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 7,
+    "barcode": "8691000633520",
+    "salesRank": 776,
+    "createdAt": "2026-06-14T09:00:00.000Z"
+  },
+  {
+    "id": "p082",
+    "slug": "prisma-hos-geldin-paketi-mavi-serinlik-3-adet",
+    "name": "Prisma Hoş Geldin Paketi Mavi Serinlik 3 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Mavi Serinlik aromalı Prisma Hoş Geldin Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-mavi-serinlik-3-adet-1.svg",
+        "alt": "Prisma Hoş Geldin Paketi Mavi Serinlik 3 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-mavi-serinlik-3-adet-2.svg",
+        "alt": "Prisma Hoş Geldin Paketi Mavi Serinlik 3 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-mavi-serinlik-3-adet-3.svg",
+        "alt": "Prisma Hoş Geldin Paketi Mavi Serinlik 3 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 702,
+        "listPrice": 739,
+        "stock": 0
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "barcode": "8691000641439",
+    "salesRank": 196,
+    "createdAt": "2026-06-16T09:00:00.000Z"
+  },
+  {
+    "id": "p083",
+    "slug": "prisma-hos-geldin-paketi-cilek-karpuz-3-adet",
+    "name": "Prisma Hoş Geldin Paketi Çilek Karpuz 3 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Çilek Karpuz aromalı Prisma Hoş Geldin Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-cilek-karpuz-3-adet-1.svg",
+        "alt": "Prisma Hoş Geldin Paketi Çilek Karpuz 3 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-cilek-karpuz-3-adet-2.svg",
+        "alt": "Prisma Hoş Geldin Paketi Çilek Karpuz 3 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-cilek-karpuz-3-adet-3.svg",
+        "alt": "Prisma Hoş Geldin Paketi Çilek Karpuz 3 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 739,
+        "listPrice": 739,
+        "stock": 6
+      }
+    ],
+    "rating": 4.38,
+    "reviewCount": 8,
+    "barcode": "8691000649358",
+    "salesRank": 399,
+    "createdAt": "2026-06-18T09:00:00.000Z"
+  },
+  {
+    "id": "p084",
+    "slug": "prisma-hos-geldin-paketi-tropik-firtina-3-adet",
+    "name": "Prisma Hoş Geldin Paketi Tropik Fırtına 3 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Tropik Fırtına aromalı Prisma Hoş Geldin Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-tropik-firtina-3-adet-1.svg",
+        "alt": "Prisma Hoş Geldin Paketi Tropik Fırtına 3 Adet"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-tropik-firtina-3-adet-2.svg",
+        "alt": "Prisma Hoş Geldin Paketi Tropik Fırtına 3 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-hos-geldin-paketi-tropik-firtina-3-adet-3.svg",
+        "alt": "Prisma Hoş Geldin Paketi Tropik Fırtına 3 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 628,
+        "listPrice": 739,
+        "stock": 27
+      }
+    ],
+    "rating": 3.71,
+    "reviewCount": 7,
+    "barcode": "8691000657277",
+    "salesRank": 587,
+    "createdAt": "2026-06-20T09:00:00.000Z"
+  },
+  {
+    "id": "p085",
+    "slug": "prisma-takim-paketi-gece-yarisi-12-adet",
+    "name": "Prisma Takım Paketi Gece Yarısı 12 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Gece Yarısı aromalı Prisma Takım Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-takim-paketi-gece-yarisi-12-adet-1.svg",
+        "alt": "Prisma Takım Paketi Gece Yarısı 12 Adet"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-gece-yarisi-12-adet-2.svg",
+        "alt": "Prisma Takım Paketi Gece Yarısı 12 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-gece-yarisi-12-adet-3.svg",
+        "alt": "Prisma Takım Paketi Gece Yarısı 12 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 2232,
+        "listPrice": 2790,
+        "stock": 15
+      }
+    ],
+    "rating": 4.29,
+    "reviewCount": 7,
+    "barcode": "8691000665196",
+    "salesRank": 715,
+    "createdAt": "2026-06-22T09:00:00.000Z"
+  },
+  {
+    "id": "p086",
+    "slug": "prisma-takim-paketi-mavi-ahududu-12-adet",
+    "name": "Prisma Takım Paketi Mavi Ahududu 12 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Mavi Ahududu aromalı Prisma Takım Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-takim-paketi-mavi-ahududu-12-adet-1.svg",
+        "alt": "Prisma Takım Paketi Mavi Ahududu 12 Adet"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-mavi-ahududu-12-adet-2.svg",
+        "alt": "Prisma Takım Paketi Mavi Ahududu 12 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-mavi-ahududu-12-adet-3.svg",
+        "alt": "Prisma Takım Paketi Mavi Ahududu 12 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 2651,
+        "listPrice": 2790,
+        "stock": 8
+      }
+    ],
+    "rating": 4.57,
+    "reviewCount": 7,
+    "barcode": "8691000673115",
+    "salesRank": 373,
+    "createdAt": "2026-06-24T09:00:00.000Z"
+  },
+  {
+    "id": "p087",
+    "slug": "prisma-takim-paketi-limon-misket-12-adet",
+    "name": "Prisma Takım Paketi Limon Misket 12 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Limon Misket aromalı Prisma Takım Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-takim-paketi-limon-misket-12-adet-1.svg",
+        "alt": "Prisma Takım Paketi Limon Misket 12 Adet"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-limon-misket-12-adet-2.svg",
+        "alt": "Prisma Takım Paketi Limon Misket 12 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-limon-misket-12-adet-3.svg",
+        "alt": "Prisma Takım Paketi Limon Misket 12 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 2790,
+        "listPrice": 2790,
+        "stock": 34
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 5,
+    "barcode": "8691000681034",
+    "salesRank": 850,
+    "createdAt": "2026-06-26T09:00:00.000Z"
+  },
+  {
+    "id": "p088",
+    "slug": "prisma-takim-paketi-uzum-buzu-12-adet",
+    "name": "Prisma Takım Paketi Üzüm Buzu 12 Adet",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Üzüm Buzu aromalı Prisma Takım Paketi. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-takim-paketi-uzum-buzu-12-adet-1.svg",
+        "alt": "Prisma Takım Paketi Üzüm Buzu 12 Adet"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-uzum-buzu-12-adet-2.svg",
+        "alt": "Prisma Takım Paketi Üzüm Buzu 12 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-takim-paketi-uzum-buzu-12-adet-3.svg",
+        "alt": "Prisma Takım Paketi Üzüm Buzu 12 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 2790,
+        "listPrice": 2790,
+        "stock": 17
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 4,
+    "barcode": "8691000688953",
+    "salesRank": 361,
+    "createdAt": "2026-06-28T09:00:00.000Z"
+  },
+  {
+    "id": "p089",
+    "slug": "akuva-karma-koli-nane-limon-24-adet",
+    "name": "Akuva Karma Koli Nane Limon 24 Adet",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Nane Limon aromalı Akuva Karma Koli. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-karma-koli-nane-limon-24-adet-1.svg",
+        "alt": "Akuva Karma Koli Nane Limon 24 Adet"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-nane-limon-24-adet-2.svg",
+        "alt": "Akuva Karma Koli Nane Limon 24 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-nane-limon-24-adet-3.svg",
+        "alt": "Akuva Karma Koli Nane Limon 24 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 990,
+        "listPrice": 990,
+        "stock": 28
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000696872",
+    "salesRank": 268,
+    "createdAt": "2026-06-30T09:00:00.000Z"
+  },
+  {
+    "id": "p090",
+    "slug": "akuva-karma-koli-seftali-24-adet",
+    "name": "Akuva Karma Koli Şeftali 24 Adet",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Şeftali aromalı Akuva Karma Koli. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-karma-koli-seftali-24-adet-1.svg",
+        "alt": "Akuva Karma Koli Şeftali 24 Adet"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-seftali-24-adet-2.svg",
+        "alt": "Akuva Karma Koli Şeftali 24 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-seftali-24-adet-3.svg",
+        "alt": "Akuva Karma Koli Şeftali 24 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 990,
+        "listPrice": 990,
+        "stock": 7
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 6,
+    "barcode": "8691000704791",
+    "salesRank": 978,
+    "createdAt": "2026-07-02T09:00:00.000Z"
+  },
+  {
+    "id": "p091",
+    "slug": "akuva-karma-koli-yaban-mersini-24-adet",
+    "name": "Akuva Karma Koli Yaban Mersini 24 Adet",
+    "brandSlug": "akuva",
+    "brandName": "AKUVA",
+    "categorySlug": "avantajli-paketler",
+    "categoryName": "Avantajlı Paketler",
+    "description": [
+      "Yaban Mersini aromalı Akuva Karma Koli. Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+      "Ürün çeşitli ve dengeli beslenmenin yerine geçmez.",
+      "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayın.",
+      "Tavsiye edilen tüketim tarihi ve parti numarası ambalajın üzerindedir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/akuva-karma-koli-yaban-mersini-24-adet-1.svg",
+        "alt": "Akuva Karma Koli Yaban Mersini 24 Adet"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-yaban-mersini-24-adet-2.svg",
+        "alt": "Akuva Karma Koli Yaban Mersini 24 Adet, yakın plan"
+      },
+      {
+        "src": "/images/products/akuva-karma-koli-yaban-mersini-24-adet-3.svg",
+        "alt": "Akuva Karma Koli Yaban Mersini 24 Adet, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 842,
+        "listPrice": 990,
+        "stock": 50
+      }
+    ],
+    "rating": 4.14,
+    "reviewCount": 7,
+    "barcode": "8691000712710",
+    "salesRank": 917,
+    "createdAt": "2026-07-04T09:00:00.000Z"
+  },
+  {
+    "id": "p092",
+    "slug": "depomata-celik-matara-siyah-750-ml",
+    "name": "Depomata Çelik Matara Siyah 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Siyah 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-siyah-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Siyah 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-siyah-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Siyah 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-siyah-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Siyah 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 799,
+        "listPrice": 799,
+        "stock": 5
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 5,
+    "barcode": "8691000720629",
+    "salesRank": 243,
+    "createdAt": "2026-07-06T09:00:00.000Z"
+  },
+  {
+    "id": "p093",
+    "slug": "depomata-celik-matara-beyaz-750-ml",
+    "name": "Depomata Çelik Matara Beyaz 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Beyaz 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-beyaz-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Beyaz 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-beyaz-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Beyaz 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-beyaz-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Beyaz 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 799,
+        "listPrice": 799,
+        "stock": 11
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 4,
+    "barcode": "8691000728548",
+    "salesRank": 940,
+    "createdAt": "2026-07-08T09:00:00.000Z"
+  },
+  {
+    "id": "p094",
+    "slug": "depomata-celik-matara-lacivert-750-ml",
+    "name": "Depomata Çelik Matara Lacivert 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Lacivert 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-lacivert-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Lacivert 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-lacivert-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Lacivert 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-lacivert-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Lacivert 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 679,
+        "listPrice": 799,
+        "stock": 44
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 6,
+    "barcode": "8691000736467",
+    "salesRank": 312,
+    "createdAt": "2026-07-10T09:00:00.000Z"
+  },
+  {
+    "id": "p095",
+    "slug": "depomata-celik-matara-kirmizi-750-ml",
+    "name": "Depomata Çelik Matara Kırmızı 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Kırmızı 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-kirmizi-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Kırmızı 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-kirmizi-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Kırmızı 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-kirmizi-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Kırmızı 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 799,
+        "listPrice": 799,
+        "stock": 34
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "barcode": "8691000744386",
+    "salesRank": 905,
+    "createdAt": "2026-07-12T09:00:00.000Z"
+  },
+  {
+    "id": "p096",
+    "slug": "depomata-celik-matara-yesil-750-ml",
+    "name": "Depomata Çelik Matara Yeşil 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Yeşil 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-yesil-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Yeşil 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-yesil-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Yeşil 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-yesil-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Yeşil 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 799,
+        "listPrice": 799,
+        "stock": 45
+      }
+    ],
+    "rating": 4.67,
+    "reviewCount": 6,
+    "barcode": "8691000752305",
+    "salesRank": 887,
+    "createdAt": "2026-07-14T09:00:00.000Z"
+  },
+  {
+    "id": "p097",
+    "slug": "depomata-celik-matara-mor-750-ml",
+    "name": "Depomata Çelik Matara Mor 750 ml",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Depomata Çelik Matara Mor 750 ml, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-celik-matara-mor-750-ml-1.svg",
+        "alt": "Depomata Çelik Matara Mor 750 ml"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-mor-750-ml-2.svg",
+        "alt": "Depomata Çelik Matara Mor 750 ml, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-celik-matara-mor-750-ml-3.svg",
+        "alt": "Depomata Çelik Matara Mor 750 ml, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 759,
+        "listPrice": 799,
+        "stock": 15
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 1,
+    "barcode": "8691000760224",
+    "salesRank": 373,
+    "createdAt": "2026-07-16T09:00:00.000Z"
+  },
+  {
+    "id": "p098",
+    "slug": "prisma-spor-matara-siyah-1-l",
+    "name": "Prisma Spor Matara Siyah 1 L",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Prisma Spor Matara Siyah 1 L, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-spor-matara-siyah-1-l-1.svg",
+        "alt": "Prisma Spor Matara Siyah 1 L"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-siyah-1-l-2.svg",
+        "alt": "Prisma Spor Matara Siyah 1 L, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-siyah-1-l-3.svg",
+        "alt": "Prisma Spor Matara Siyah 1 L, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 449,
+        "listPrice": 449,
+        "stock": 27
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 6,
+    "barcode": "8691000768143",
+    "salesRank": 565,
+    "createdAt": "2026-07-18T09:00:00.000Z"
+  },
+  {
+    "id": "p099",
+    "slug": "prisma-spor-matara-kirmizi-1-l",
+    "name": "Prisma Spor Matara Kırmızı 1 L",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Prisma Spor Matara Kırmızı 1 L, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-spor-matara-kirmizi-1-l-1.svg",
+        "alt": "Prisma Spor Matara Kırmızı 1 L"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-kirmizi-1-l-2.svg",
+        "alt": "Prisma Spor Matara Kırmızı 1 L, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-kirmizi-1-l-3.svg",
+        "alt": "Prisma Spor Matara Kırmızı 1 L, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 359,
+        "listPrice": 449,
+        "stock": 5
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 2,
+    "barcode": "8691000776062",
+    "salesRank": 686,
+    "createdAt": "2026-07-20T09:00:00.000Z"
+  },
+  {
+    "id": "p100",
+    "slug": "prisma-spor-matara-lacivert-1-l",
+    "name": "Prisma Spor Matara Lacivert 1 L",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Prisma Spor Matara Lacivert 1 L, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-spor-matara-lacivert-1-l-1.svg",
+        "alt": "Prisma Spor Matara Lacivert 1 L"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-lacivert-1-l-2.svg",
+        "alt": "Prisma Spor Matara Lacivert 1 L, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-lacivert-1-l-3.svg",
+        "alt": "Prisma Spor Matara Lacivert 1 L, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 449,
+        "listPrice": 449,
+        "stock": 12
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000783981",
+    "salesRank": 781,
+    "createdAt": "2026-07-22T09:00:00.000Z"
+  },
+  {
+    "id": "p101",
+    "slug": "prisma-spor-matara-mor-1-l",
+    "name": "Prisma Spor Matara Mor 1 L",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Prisma Spor Matara Mor 1 L, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-spor-matara-mor-1-l-1.svg",
+        "alt": "Prisma Spor Matara Mor 1 L"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-mor-1-l-2.svg",
+        "alt": "Prisma Spor Matara Mor 1 L, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-mor-1-l-3.svg",
+        "alt": "Prisma Spor Matara Mor 1 L, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 449,
+        "listPrice": 449,
+        "stock": 45
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 9,
+    "barcode": "8691000791900",
+    "salesRank": 729,
+    "createdAt": "2026-07-24T09:00:00.000Z"
+  },
+  {
+    "id": "p102",
+    "slug": "prisma-spor-matara-beyaz-1-l",
+    "name": "Prisma Spor Matara Beyaz 1 L",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "mataralar",
+    "categoryName": "Mataralar",
+    "description": [
+      "Prisma Spor Matara Beyaz 1 L, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-spor-matara-beyaz-1-l-1.svg",
+        "alt": "Prisma Spor Matara Beyaz 1 L"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-beyaz-1-l-2.svg",
+        "alt": "Prisma Spor Matara Beyaz 1 L, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-spor-matara-beyaz-1-l-3.svg",
+        "alt": "Prisma Spor Matara Beyaz 1 L, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 449,
+        "listPrice": 449,
+        "stock": 43
+      }
+    ],
+    "rating": 3.88,
+    "reviewCount": 8,
+    "barcode": "8691000799819",
+    "salesRank": 606,
+    "createdAt": "2026-07-26T09:00:00.000Z"
+  },
+  {
+    "id": "p103",
+    "slug": "depomata-spor-havlusu-siyah",
+    "name": "Depomata Spor Havlusu Siyah",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Spor Havlusu Siyah, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-spor-havlusu-siyah-1.svg",
+        "alt": "Depomata Spor Havlusu Siyah"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-siyah-2.svg",
+        "alt": "Depomata Spor Havlusu Siyah, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-siyah-3.svg",
+        "alt": "Depomata Spor Havlusu Siyah, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 16
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 59
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 307,
+        "listPrice": 307,
+        "stock": 16
+      }
+    ],
+    "rating": 4.25,
+    "reviewCount": 8,
+    "barcode": "8691000807738",
+    "salesRank": 827,
+    "createdAt": "2026-07-28T09:00:00.000Z"
+  },
+  {
+    "id": "p104",
+    "slug": "depomata-spor-havlusu-lacivert",
+    "name": "Depomata Spor Havlusu Lacivert",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Spor Havlusu Lacivert, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-spor-havlusu-lacivert-1.svg",
+        "alt": "Depomata Spor Havlusu Lacivert"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-lacivert-2.svg",
+        "alt": "Depomata Spor Havlusu Lacivert, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-lacivert-3.svg",
+        "alt": "Depomata Spor Havlusu Lacivert, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 28
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 15
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 307,
+        "listPrice": 307,
+        "stock": 56
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 6,
+    "barcode": "8691000815657",
+    "salesRank": 491,
+    "createdAt": "2026-07-30T09:00:00.000Z"
+  },
+  {
+    "id": "p105",
+    "slug": "depomata-spor-havlusu-yesil",
+    "name": "Depomata Spor Havlusu Yeşil",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Spor Havlusu Yeşil, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-spor-havlusu-yesil-1.svg",
+        "alt": "Depomata Spor Havlusu Yeşil"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-yesil-2.svg",
+        "alt": "Depomata Spor Havlusu Yeşil, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-yesil-3.svg",
+        "alt": "Depomata Spor Havlusu Yeşil, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 237,
+        "listPrice": 279,
+        "stock": 58
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 237,
+        "listPrice": 279,
+        "stock": 39
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 261,
+        "listPrice": 307,
+        "stock": 32
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 2,
+    "barcode": "8691000823576",
+    "salesRank": 14,
+    "createdAt": "2026-08-01T09:00:00.000Z"
+  },
+  {
+    "id": "p106",
+    "slug": "depomata-spor-havlusu-mor",
+    "name": "Depomata Spor Havlusu Mor",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Spor Havlusu Mor, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-spor-havlusu-mor-1.svg",
+        "alt": "Depomata Spor Havlusu Mor"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-mor-2.svg",
+        "alt": "Depomata Spor Havlusu Mor, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-spor-havlusu-mor-3.svg",
+        "alt": "Depomata Spor Havlusu Mor, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 0
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 279,
+        "listPrice": 279,
+        "stock": 0
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 307,
+        "listPrice": 307,
+        "stock": 0
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 6,
+    "barcode": "8691000831495",
+    "salesRank": 780,
+    "createdAt": "2026-08-03T09:00:00.000Z"
+  },
+  {
+    "id": "p107",
+    "slug": "depomata-antrenman-cantasi-siyah",
+    "name": "Depomata Antrenman Çantası Siyah",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Antrenman Çantası Siyah, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-siyah-1.svg",
+        "alt": "Depomata Antrenman Çantası Siyah"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-siyah-2.svg",
+        "alt": "Depomata Antrenman Çantası Siyah, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-siyah-3.svg",
+        "alt": "Depomata Antrenman Çantası Siyah, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 1071,
+        "listPrice": 1190,
+        "stock": 48
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "barcode": "8691000839414",
+    "salesRank": 642,
+    "createdAt": "2026-08-05T09:00:00.000Z"
+  },
+  {
+    "id": "p108",
+    "slug": "depomata-antrenman-cantasi-kirmizi",
+    "name": "Depomata Antrenman Çantası Kırmızı",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Antrenman Çantası Kırmızı, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-kirmizi-1.svg",
+        "alt": "Depomata Antrenman Çantası Kırmızı"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-kirmizi-2.svg",
+        "alt": "Depomata Antrenman Çantası Kırmızı, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-kirmizi-3.svg",
+        "alt": "Depomata Antrenman Çantası Kırmızı, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 1190,
+        "listPrice": 1190,
+        "stock": 0
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "barcode": "8691000847333",
+    "salesRank": 687,
+    "createdAt": "2026-08-07T09:00:00.000Z"
+  },
+  {
+    "id": "p109",
+    "slug": "depomata-antrenman-cantasi-lacivert",
+    "name": "Depomata Antrenman Çantası Lacivert",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Antrenman Çantası Lacivert, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-lacivert-1.svg",
+        "alt": "Depomata Antrenman Çantası Lacivert"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-lacivert-2.svg",
+        "alt": "Depomata Antrenman Çantası Lacivert, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-lacivert-3.svg",
+        "alt": "Depomata Antrenman Çantası Lacivert, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 1190,
+        "listPrice": 1190,
+        "stock": 5
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 1,
+    "barcode": "8691000855252",
+    "salesRank": 218,
+    "createdAt": "2026-08-09T09:00:00.000Z"
+  },
+  {
+    "id": "p110",
+    "slug": "depomata-antrenman-cantasi-yesil",
+    "name": "Depomata Antrenman Çantası Yeşil",
+    "brandSlug": "depomata",
+    "brandName": "DEPOMATA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Depomata Antrenman Çantası Yeşil, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-yesil-1.svg",
+        "alt": "Depomata Antrenman Çantası Yeşil"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-yesil-2.svg",
+        "alt": "Depomata Antrenman Çantası Yeşil, yakın plan"
+      },
+      {
+        "src": "/images/products/depomata-antrenman-cantasi-yesil-3.svg",
+        "alt": "Depomata Antrenman Çantası Yeşil, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Seçenek",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Tek Seçenek",
+        "price": 1190,
+        "listPrice": 1190,
+        "stock": 5
+      }
+    ],
+    "rating": 4.56,
+    "reviewCount": 9,
+    "barcode": "8691000863171",
+    "salesRank": 600,
+    "createdAt": "2026-08-11T09:00:00.000Z"
+  },
+  {
+    "id": "p111",
+    "slug": "prisma-sapka-siyah",
+    "name": "Prisma Şapka Siyah",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Prisma Şapka Siyah, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-sapka-siyah-1.svg",
+        "alt": "Prisma Şapka Siyah"
+      },
+      {
+        "src": "/images/products/prisma-sapka-siyah-2.svg",
+        "alt": "Prisma Şapka Siyah, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-sapka-siyah-3.svg",
+        "alt": "Prisma Şapka Siyah, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 4
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 15
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 429,
+        "listPrice": 429,
+        "stock": 4
+      }
+    ],
+    "rating": 0,
+    "reviewCount": 0,
+    "barcode": "8691000871090",
+    "salesRank": 443,
+    "createdAt": "2026-08-13T09:00:00.000Z"
+  },
+  {
+    "id": "p112",
+    "slug": "prisma-sapka-beyaz",
+    "name": "Prisma Şapka Beyaz",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Prisma Şapka Beyaz, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-sapka-beyaz-1.svg",
+        "alt": "Prisma Şapka Beyaz"
+      },
+      {
+        "src": "/images/products/prisma-sapka-beyaz-2.svg",
+        "alt": "Prisma Şapka Beyaz, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-sapka-beyaz-3.svg",
+        "alt": "Prisma Şapka Beyaz, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 27
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 28
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 429,
+        "listPrice": 429,
+        "stock": 54
+      }
+    ],
+    "rating": 4.67,
+    "reviewCount": 6,
+    "barcode": "8691000879009",
+    "salesRank": 793,
+    "createdAt": "2026-08-15T09:00:00.000Z"
+  },
+  {
+    "id": "p113",
+    "slug": "prisma-sapka-kirmizi",
+    "name": "Prisma Şapka Kırmızı",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Prisma Şapka Kırmızı, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-sapka-kirmizi-1.svg",
+        "alt": "Prisma Şapka Kırmızı"
+      },
+      {
+        "src": "/images/products/prisma-sapka-kirmizi-2.svg",
+        "alt": "Prisma Şapka Kırmızı, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-sapka-kirmizi-3.svg",
+        "alt": "Prisma Şapka Kırmızı, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 56
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 390,
+        "listPrice": 390,
+        "stock": 4
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 429,
+        "listPrice": 429,
+        "stock": 59
+      }
+    ],
+    "rating": 4.44,
+    "reviewCount": 9,
+    "barcode": "8691000886928",
+    "salesRank": 682,
+    "createdAt": "2026-08-17T09:00:00.000Z"
+  },
+  {
+    "id": "p114",
+    "slug": "prisma-sapka-mor",
+    "name": "Prisma Şapka Mor",
+    "brandSlug": "prisma",
+    "brandName": "PRISMA",
+    "categorySlug": "spor-aksesuarlari",
+    "categoryName": "Spor Aksesuarları",
+    "description": [
+      "Prisma Şapka Mor, antrenmanda ve günlük kullanımda pratiklik için tasarlandı.",
+      "İlk kullanımdan önce ılık su ve yumuşak bir bezle temizleyin.",
+      "Renkler ekran ayarlarına göre küçük farklılıklar gösterebilir."
+    ],
+    "images": [
+      {
+        "src": "/images/products/prisma-sapka-mor-1.svg",
+        "alt": "Prisma Şapka Mor"
+      },
+      {
+        "src": "/images/products/prisma-sapka-mor-2.svg",
+        "alt": "Prisma Şapka Mor, yakın plan"
+      },
+      {
+        "src": "/images/products/prisma-sapka-mor-3.svg",
+        "alt": "Prisma Şapka Mor, üçlü görünüm"
+      }
+    ],
+    "variantLabel": "Beden",
+    "variants": [
+      {
+        "id": "v1",
+        "label": "Küçük",
+        "price": 351,
+        "listPrice": 390,
+        "stock": 58
+      },
+      {
+        "id": "v2",
+        "label": "Orta",
+        "price": 351,
+        "listPrice": 390,
+        "stock": 47
+      },
+      {
+        "id": "v3",
+        "label": "Büyük",
+        "price": 386,
+        "listPrice": 429,
+        "stock": 35
+      }
+    ],
+    "rating": 4.33,
+    "reviewCount": 9,
+    "barcode": "8691000894847",
+    "salesRank": 971,
+    "createdAt": "2026-08-19T09:00:00.000Z"
+  }
+]

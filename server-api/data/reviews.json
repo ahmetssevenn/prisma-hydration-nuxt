@@ -1,0 +1,4880 @@
+[
+  {
+    "id": "p002-r1",
+    "productId": "p002",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r2",
+    "productId": "p002",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r3",
+    "productId": "p002",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r4",
+    "productId": "p002",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r5",
+    "productId": "p002",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r6",
+    "productId": "p002",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p002-r7",
+    "productId": "p002",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p003-r1",
+    "productId": "p003",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p003-r2",
+    "productId": "p003",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p003-r3",
+    "productId": "p003",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p003-r4",
+    "productId": "p003",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r1",
+    "productId": "p004",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r2",
+    "productId": "p004",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r3",
+    "productId": "p004",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r4",
+    "productId": "p004",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r5",
+    "productId": "p004",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r6",
+    "productId": "p004",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p004-r7",
+    "productId": "p004",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p005-r1",
+    "productId": "p005",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r1",
+    "productId": "p006",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r2",
+    "productId": "p006",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "M. D.",
+    "createdAt": "2026-10-05T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r3",
+    "productId": "p006",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-26T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r4",
+    "productId": "p006",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-10-14T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r5",
+    "productId": "p006",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r6",
+    "productId": "p006",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r7",
+    "productId": "p006",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r8",
+    "productId": "p006",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p006-r9",
+    "productId": "p006",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r1",
+    "productId": "p007",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r2",
+    "productId": "p007",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r3",
+    "productId": "p007",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r4",
+    "productId": "p007",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-07T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r5",
+    "productId": "p007",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r6",
+    "productId": "p007",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-10-06T12:00:00.000Z"
+  },
+  {
+    "id": "p007-r7",
+    "productId": "p007",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-07T12:00:00.000Z"
+  },
+  {
+    "id": "p008-r1",
+    "productId": "p008",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p009-r1",
+    "productId": "p009",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p009-r2",
+    "productId": "p009",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "p009-r3",
+    "productId": "p009",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p010-r1",
+    "productId": "p010",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p010-r2",
+    "productId": "p010",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p010-r3",
+    "productId": "p010",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p010-r4",
+    "productId": "p010",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p010-r5",
+    "productId": "p010",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-05T12:00:00.000Z"
+  },
+  {
+    "id": "p011-r1",
+    "productId": "p011",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-24T12:00:00.000Z"
+  },
+  {
+    "id": "p011-r2",
+    "productId": "p011",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r1",
+    "productId": "p013",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r2",
+    "productId": "p013",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r3",
+    "productId": "p013",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r4",
+    "productId": "p013",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r5",
+    "productId": "p013",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r6",
+    "productId": "p013",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r7",
+    "productId": "p013",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r8",
+    "productId": "p013",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p013-r9",
+    "productId": "p013",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p014-r1",
+    "productId": "p014",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r1",
+    "productId": "p015",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-07T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r2",
+    "productId": "p015",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r3",
+    "productId": "p015",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r4",
+    "productId": "p015",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r5",
+    "productId": "p015",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r6",
+    "productId": "p015",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p015-r7",
+    "productId": "p015",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r1",
+    "productId": "p016",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r2",
+    "productId": "p016",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r3",
+    "productId": "p016",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r4",
+    "productId": "p016",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r5",
+    "productId": "p016",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r6",
+    "productId": "p016",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r7",
+    "productId": "p016",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r8",
+    "productId": "p016",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p016-r9",
+    "productId": "p016",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "E. T.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r1",
+    "productId": "p017",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r2",
+    "productId": "p017",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r3",
+    "productId": "p017",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r4",
+    "productId": "p017",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r5",
+    "productId": "p017",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r6",
+    "productId": "p017",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r7",
+    "productId": "p017",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+    "id": "p017-r8",
+    "productId": "p017",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p018-r1",
+    "productId": "p018",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p019-r1",
+    "productId": "p019",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-05T12:00:00.000Z"
+  },
+  {
+    "id": "p020-r1",
+    "productId": "p020",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "p020-r2",
+    "productId": "p020",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p020-r3",
+    "productId": "p020",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p021-r1",
+    "productId": "p021",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p021-r2",
+    "productId": "p021",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p021-r3",
+    "productId": "p021",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p021-r4",
+    "productId": "p021",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+    "id": "p022-r1",
+    "productId": "p022",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p022-r2",
+    "productId": "p022",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "p022-r3",
+    "productId": "p022",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p022-r4",
+    "productId": "p022",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p022-r5",
+    "productId": "p022",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p024-r1",
+    "productId": "p024",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p024-r2",
+    "productId": "p024",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p024-r3",
+    "productId": "p024",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p024-r4",
+    "productId": "p024",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p025-r1",
+    "productId": "p025",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p025-r2",
+    "productId": "p025",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p026-r1",
+    "productId": "p026",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p026-r2",
+    "productId": "p026",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r1",
+    "productId": "p027",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r2",
+    "productId": "p027",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-11-18T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r3",
+    "productId": "p027",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r4",
+    "productId": "p027",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r5",
+    "productId": "p027",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r6",
+    "productId": "p027",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r7",
+    "productId": "p027",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r8",
+    "productId": "p027",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p027-r9",
+    "productId": "p027",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r1",
+    "productId": "p028",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r2",
+    "productId": "p028",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r3",
+    "productId": "p028",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r4",
+    "productId": "p028",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r5",
+    "productId": "p028",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p028-r6",
+    "productId": "p028",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-10-14T12:00:00.000Z"
+  },
+  {
+    "id": "p029-r1",
+    "productId": "p029",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "p029-r2",
+    "productId": "p029",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "E. T.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p029-r3",
+    "productId": "p029",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p029-r4",
+    "productId": "p029",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p029-r5",
+    "productId": "p029",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-06T12:00:00.000Z"
+  },
+  {
+    "id": "p030-r1",
+    "productId": "p030",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p030-r2",
+    "productId": "p030",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-05T12:00:00.000Z"
+  },
+  {
+    "id": "p031-r1",
+    "productId": "p031",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r1",
+    "productId": "p032",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r2",
+    "productId": "p032",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-06T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r3",
+    "productId": "p032",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r4",
+    "productId": "p032",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r5",
+    "productId": "p032",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-12T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r6",
+    "productId": "p032",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r7",
+    "productId": "p032",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r8",
+    "productId": "p032",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+    "id": "p032-r9",
+    "productId": "p032",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r1",
+    "productId": "p033",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r2",
+    "productId": "p033",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r3",
+    "productId": "p033",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r4",
+    "productId": "p033",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-12T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r5",
+    "productId": "p033",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r6",
+    "productId": "p033",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r7",
+    "productId": "p033",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "B. A.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r8",
+    "productId": "p033",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p033-r9",
+    "productId": "p033",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r1",
+    "productId": "p035",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r2",
+    "productId": "p035",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r3",
+    "productId": "p035",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-23T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r4",
+    "productId": "p035",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r5",
+    "productId": "p035",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r6",
+    "productId": "p035",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "id": "p035-r7",
+    "productId": "p035",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r1",
+    "productId": "p036",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r2",
+    "productId": "p036",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-24T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r3",
+    "productId": "p036",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "M. D.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r4",
+    "productId": "p036",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r5",
+    "productId": "p036",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r6",
+    "productId": "p036",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p036-r7",
+    "productId": "p036",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p037-r1",
+    "productId": "p037",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p037-r2",
+    "productId": "p037",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p037-r3",
+    "productId": "p037",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p037-r4",
+    "productId": "p037",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p037-r5",
+    "productId": "p037",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-10-23T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r1",
+    "productId": "p038",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r2",
+    "productId": "p038",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r3",
+    "productId": "p038",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-10-21T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r4",
+    "productId": "p038",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r5",
+    "productId": "p038",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p038-r6",
+    "productId": "p038",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p039-r1",
+    "productId": "p039",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "p039-r2",
+    "productId": "p039",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p039-r3",
+    "productId": "p039",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-09-24T12:00:00.000Z"
+  },
+  {
+    "id": "p040-r1",
+    "productId": "p040",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-24T12:00:00.000Z"
+  },
+  {
+    "id": "p040-r2",
+    "productId": "p040",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p040-r3",
+    "productId": "p040",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p040-r4",
+    "productId": "p040",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p040-r5",
+    "productId": "p040",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "E. T.",
+    "createdAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r1",
+    "productId": "p041",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-10-23T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r2",
+    "productId": "p041",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r3",
+    "productId": "p041",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r4",
+    "productId": "p041",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r5",
+    "productId": "p041",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r6",
+    "productId": "p041",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r7",
+    "productId": "p041",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r8",
+    "productId": "p041",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p041-r9",
+    "productId": "p041",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r1",
+    "productId": "p042",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r2",
+    "productId": "p042",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r3",
+    "productId": "p042",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r4",
+    "productId": "p042",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r5",
+    "productId": "p042",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r6",
+    "productId": "p042",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p042-r7",
+    "productId": "p042",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r1",
+    "productId": "p043",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r2",
+    "productId": "p043",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r3",
+    "productId": "p043",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r4",
+    "productId": "p043",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r5",
+    "productId": "p043",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r6",
+    "productId": "p043",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r7",
+    "productId": "p043",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r8",
+    "productId": "p043",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p043-r9",
+    "productId": "p043",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r1",
+    "productId": "p044",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r2",
+    "productId": "p044",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r3",
+    "productId": "p044",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r4",
+    "productId": "p044",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r5",
+    "productId": "p044",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-09-23T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r6",
+    "productId": "p044",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r7",
+    "productId": "p044",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p044-r8",
+    "productId": "p044",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p046-r1",
+    "productId": "p046",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "p046-r2",
+    "productId": "p046",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p046-r3",
+    "productId": "p046",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "id": "p046-r4",
+    "productId": "p046",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p047-r1",
+    "productId": "p047",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r1",
+    "productId": "p048",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r2",
+    "productId": "p048",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r3",
+    "productId": "p048",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-10-11T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r4",
+    "productId": "p048",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r5",
+    "productId": "p048",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r6",
+    "productId": "p048",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p048-r7",
+    "productId": "p048",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r1",
+    "productId": "p049",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r2",
+    "productId": "p049",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r3",
+    "productId": "p049",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r4",
+    "productId": "p049",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r5",
+    "productId": "p049",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r6",
+    "productId": "p049",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r7",
+    "productId": "p049",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r8",
+    "productId": "p049",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p049-r9",
+    "productId": "p049",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p050-r1",
+    "productId": "p050",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p050-r2",
+    "productId": "p050",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-24T12:00:00.000Z"
+  },
+  {
+    "id": "p050-r3",
+    "productId": "p050",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p050-r4",
+    "productId": "p050",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p051-r1",
+    "productId": "p051",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p052-r1",
+    "productId": "p052",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r1",
+    "productId": "p053",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r2",
+    "productId": "p053",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-24T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r3",
+    "productId": "p053",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r4",
+    "productId": "p053",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r5",
+    "productId": "p053",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "p053-r6",
+    "productId": "p053",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r1",
+    "productId": "p054",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r2",
+    "productId": "p054",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r3",
+    "productId": "p054",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-06T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r4",
+    "productId": "p054",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "S. K.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r5",
+    "productId": "p054",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r6",
+    "productId": "p054",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r7",
+    "productId": "p054",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r8",
+    "productId": "p054",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-14T12:00:00.000Z"
+  },
+  {
+    "id": "p054-r9",
+    "productId": "p054",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p055-r1",
+    "productId": "p055",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-26T12:00:00.000Z"
+  },
+  {
+    "id": "p055-r2",
+    "productId": "p055",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p055-r3",
+    "productId": "p055",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r1",
+    "productId": "p057",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r2",
+    "productId": "p057",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r3",
+    "productId": "p057",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-17T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r4",
+    "productId": "p057",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-15T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r5",
+    "productId": "p057",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p057-r6",
+    "productId": "p057",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p058-r1",
+    "productId": "p058",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p058-r2",
+    "productId": "p058",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p058-r3",
+    "productId": "p058",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p058-r4",
+    "productId": "p058",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p058-r5",
+    "productId": "p058",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p059-r1",
+    "productId": "p059",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p059-r2",
+    "productId": "p059",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p060-r1",
+    "productId": "p060",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p060-r2",
+    "productId": "p060",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p060-r3",
+    "productId": "p060",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r1",
+    "productId": "p061",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r2",
+    "productId": "p061",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r3",
+    "productId": "p061",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "S. K.",
+    "createdAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r4",
+    "productId": "p061",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r5",
+    "productId": "p061",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "M. D.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r6",
+    "productId": "p061",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p061-r7",
+    "productId": "p061",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r1",
+    "productId": "p062",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r2",
+    "productId": "p062",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r3",
+    "productId": "p062",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r4",
+    "productId": "p062",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r5",
+    "productId": "p062",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r6",
+    "productId": "p062",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r7",
+    "productId": "p062",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p062-r8",
+    "productId": "p062",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r1",
+    "productId": "p063",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r2",
+    "productId": "p063",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r3",
+    "productId": "p063",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r4",
+    "productId": "p063",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r5",
+    "productId": "p063",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-26T12:00:00.000Z"
+  },
+  {
+    "id": "p063-r6",
+    "productId": "p063",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r1",
+    "productId": "p064",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-28T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r2",
+    "productId": "p064",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r3",
+    "productId": "p064",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r4",
+    "productId": "p064",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r5",
+    "productId": "p064",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-23T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r6",
+    "productId": "p064",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r7",
+    "productId": "p064",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "E. T.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p064-r8",
+    "productId": "p064",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "p065-r1",
+    "productId": "p065",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p065-r2",
+    "productId": "p065",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p065-r3",
+    "productId": "p065",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p065-r4",
+    "productId": "p065",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r1",
+    "productId": "p066",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r2",
+    "productId": "p066",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r3",
+    "productId": "p066",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r4",
+    "productId": "p066",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r5",
+    "productId": "p066",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-11-13T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r6",
+    "productId": "p066",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r7",
+    "productId": "p066",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r8",
+    "productId": "p066",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-11-25T12:00:00.000Z"
+  },
+  {
+    "id": "p066-r9",
+    "productId": "p066",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r1",
+    "productId": "p068",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r2",
+    "productId": "p068",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r3",
+    "productId": "p068",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r4",
+    "productId": "p068",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r5",
+    "productId": "p068",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r6",
+    "productId": "p068",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r7",
+    "productId": "p068",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p068-r8",
+    "productId": "p068",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-10-24T12:00:00.000Z"
+  },
+  {
+    "id": "p069-r1",
+    "productId": "p069",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p069-r2",
+    "productId": "p069",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p069-r3",
+    "productId": "p069",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p069-r4",
+    "productId": "p069",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p070-r1",
+    "productId": "p070",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p070-r2",
+    "productId": "p070",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p070-r3",
+    "productId": "p070",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "p070-r4",
+    "productId": "p070",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p071-r1",
+    "productId": "p071",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p071-r2",
+    "productId": "p071",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p071-r3",
+    "productId": "p071",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "S. K.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r1",
+    "productId": "p072",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-25T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r2",
+    "productId": "p072",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r3",
+    "productId": "p072",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r4",
+    "productId": "p072",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-11T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r5",
+    "productId": "p072",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p072-r6",
+    "productId": "p072",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r1",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r2",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "M. D.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r3",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r4",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r5",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r6",
+    "productId": "p073",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-05T12:00:00.000Z"
+  },
+  {
+    "id": "p073-r7",
+    "productId": "p073",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p074-r1",
+    "productId": "p074",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "p074-r2",
+    "productId": "p074",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p074-r3",
+    "productId": "p074",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p074-r4",
+    "productId": "p074",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p074-r5",
+    "productId": "p074",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p075-r1",
+    "productId": "p075",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p075-r2",
+    "productId": "p075",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p075-r3",
+    "productId": "p075",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p075-r4",
+    "productId": "p075",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p075-r5",
+    "productId": "p075",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "p076-r1",
+    "productId": "p076",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p076-r2",
+    "productId": "p076",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "p076-r3",
+    "productId": "p076",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p076-r4",
+    "productId": "p076",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p076-r5",
+    "productId": "p076",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p077-r1",
+    "productId": "p077",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p077-r2",
+    "productId": "p077",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p077-r3",
+    "productId": "p077",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "p079-r1",
+    "productId": "p079",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p079-r2",
+    "productId": "p079",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p079-r3",
+    "productId": "p079",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "E. T.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p079-r4",
+    "productId": "p079",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p079-r5",
+    "productId": "p079",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p080-r1",
+    "productId": "p080",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": "p080-r2",
+    "productId": "p080",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-18T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r1",
+    "productId": "p081",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r2",
+    "productId": "p081",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r3",
+    "productId": "p081",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r4",
+    "productId": "p081",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r5",
+    "productId": "p081",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r6",
+    "productId": "p081",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p081-r7",
+    "productId": "p081",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p082-r1",
+    "productId": "p082",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p082-r2",
+    "productId": "p082",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-10-17T12:00:00.000Z"
+  },
+  {
+    "id": "p082-r3",
+    "productId": "p082",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-01T12:00:00.000Z"
+  },
+  {
+    "id": "p082-r4",
+    "productId": "p082",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r1",
+    "productId": "p083",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r2",
+    "productId": "p083",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r3",
+    "productId": "p083",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-16T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r4",
+    "productId": "p083",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r5",
+    "productId": "p083",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r6",
+    "productId": "p083",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r7",
+    "productId": "p083",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p083-r8",
+    "productId": "p083",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r1",
+    "productId": "p084",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r2",
+    "productId": "p084",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r3",
+    "productId": "p084",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r4",
+    "productId": "p084",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r5",
+    "productId": "p084",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "M. D.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r6",
+    "productId": "p084",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-11-07T12:00:00.000Z"
+  },
+  {
+    "id": "p084-r7",
+    "productId": "p084",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r1",
+    "productId": "p085",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r2",
+    "productId": "p085",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r3",
+    "productId": "p085",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r4",
+    "productId": "p085",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-28T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r5",
+    "productId": "p085",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r6",
+    "productId": "p085",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p085-r7",
+    "productId": "p085",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "E. T.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r1",
+    "productId": "p086",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r2",
+    "productId": "p086",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r3",
+    "productId": "p086",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r4",
+    "productId": "p086",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r5",
+    "productId": "p086",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r6",
+    "productId": "p086",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p086-r7",
+    "productId": "p086",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p087-r1",
+    "productId": "p087",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": "p087-r2",
+    "productId": "p087",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p087-r3",
+    "productId": "p087",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p087-r4",
+    "productId": "p087",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "p087-r5",
+    "productId": "p087",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "p088-r1",
+    "productId": "p088",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p088-r2",
+    "productId": "p088",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p088-r3",
+    "productId": "p088",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p088-r4",
+    "productId": "p088",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r1",
+    "productId": "p090",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r2",
+    "productId": "p090",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r3",
+    "productId": "p090",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r4",
+    "productId": "p090",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r5",
+    "productId": "p090",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-17T12:00:00.000Z"
+  },
+  {
+    "id": "p090-r6",
+    "productId": "p090",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r1",
+    "productId": "p091",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r2",
+    "productId": "p091",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r3",
+    "productId": "p091",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r4",
+    "productId": "p091",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r5",
+    "productId": "p091",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-07T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r6",
+    "productId": "p091",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-18T12:00:00.000Z"
+  },
+  {
+    "id": "p091-r7",
+    "productId": "p091",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p092-r1",
+    "productId": "p092",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-20T12:00:00.000Z"
+  },
+  {
+    "id": "p092-r2",
+    "productId": "p092",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-12T12:00:00.000Z"
+  },
+  {
+    "id": "p092-r3",
+    "productId": "p092",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p092-r4",
+    "productId": "p092",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-07T12:00:00.000Z"
+  },
+  {
+    "id": "p092-r5",
+    "productId": "p092",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p093-r1",
+    "productId": "p093",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p093-r2",
+    "productId": "p093",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "B. A.",
+    "createdAt": "2026-10-16T12:00:00.000Z"
+  },
+  {
+    "id": "p093-r3",
+    "productId": "p093",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+    "id": "p093-r4",
+    "productId": "p093",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-11-14T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r1",
+    "productId": "p094",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "B. A.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r2",
+    "productId": "p094",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r3",
+    "productId": "p094",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r4",
+    "productId": "p094",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r5",
+    "productId": "p094",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p094-r6",
+    "productId": "p094",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p095-r1",
+    "productId": "p095",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "p095-r2",
+    "productId": "p095",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r1",
+    "productId": "p096",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r2",
+    "productId": "p096",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r3",
+    "productId": "p096",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r4",
+    "productId": "p096",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "S. K.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r5",
+    "productId": "p096",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p096-r6",
+    "productId": "p096",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p097-r1",
+    "productId": "p097",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r1",
+    "productId": "p098",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-09-21T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r2",
+    "productId": "p098",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r3",
+    "productId": "p098",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-06T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r4",
+    "productId": "p098",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-03T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r5",
+    "productId": "p098",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "p098-r6",
+    "productId": "p098",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-04T12:00:00.000Z"
+  },
+  {
+    "id": "p099-r1",
+    "productId": "p099",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p099-r2",
+    "productId": "p099",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r1",
+    "productId": "p101",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-08T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r2",
+    "productId": "p101",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r3",
+    "productId": "p101",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-23T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r4",
+    "productId": "p101",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r5",
+    "productId": "p101",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-12T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r6",
+    "productId": "p101",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-05T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r7",
+    "productId": "p101",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-10-23T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r8",
+    "productId": "p101",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p101-r9",
+    "productId": "p101",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r1",
+    "productId": "p102",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r2",
+    "productId": "p102",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r3",
+    "productId": "p102",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-07T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r4",
+    "productId": "p102",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "M. D.",
+    "createdAt": "2026-10-26T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r5",
+    "productId": "p102",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r6",
+    "productId": "p102",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "S. K.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r7",
+    "productId": "p102",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-16T12:00:00.000Z"
+  },
+  {
+    "id": "p102-r8",
+    "productId": "p102",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-26T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r1",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-10-07T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r2",
+    "productId": "p103",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "B. A.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r3",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "D. Ş.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r4",
+    "productId": "p103",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-22T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r5",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r6",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r7",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-12T12:00:00.000Z"
+  },
+  {
+    "id": "p103-r8",
+    "productId": "p103",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-18T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r1",
+    "productId": "p104",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r2",
+    "productId": "p104",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-11-11T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r3",
+    "productId": "p104",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r4",
+    "productId": "p104",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r5",
+    "productId": "p104",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-19T12:00:00.000Z"
+  },
+  {
+    "id": "p104-r6",
+    "productId": "p104",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p105-r1",
+    "productId": "p105",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p105-r2",
+    "productId": "p105",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-04T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r1",
+    "productId": "p106",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-24T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r2",
+    "productId": "p106",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r3",
+    "productId": "p106",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "S. K.",
+    "createdAt": "2026-09-09T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r4",
+    "productId": "p106",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "C. Ö.",
+    "createdAt": "2026-09-20T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r5",
+    "productId": "p106",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "E. T.",
+    "createdAt": "2026-09-18T12:00:00.000Z"
+  },
+  {
+    "id": "p106-r6",
+    "productId": "p106",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "M. D.",
+    "createdAt": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "p107-r1",
+    "productId": "p107",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "S. K.",
+    "createdAt": "2026-11-09T12:00:00.000Z"
+  },
+  {
+    "id": "p107-r2",
+    "productId": "p107",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-11-21T12:00:00.000Z"
+  },
+  {
+    "id": "p108-r1",
+    "productId": "p108",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "M. D.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p108-r2",
+    "productId": "p108",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "S. K.",
+    "createdAt": "2026-09-02T12:00:00.000Z"
+  },
+  {
+    "id": "p108-r3",
+    "productId": "p108",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-06T12:00:00.000Z"
+  },
+  {
+    "id": "p108-r4",
+    "productId": "p108",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "M. D.",
+    "createdAt": "2026-11-02T12:00:00.000Z"
+  },
+  {
+    "id": "p109-r1",
+    "productId": "p109",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "S. K.",
+    "createdAt": "2026-10-13T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r1",
+    "productId": "p110",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-17T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r2",
+    "productId": "p110",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "S. K.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r3",
+    "productId": "p110",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-23T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r4",
+    "productId": "p110",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r5",
+    "productId": "p110",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-26T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r6",
+    "productId": "p110",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-01T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r7",
+    "productId": "p110",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "Z. G.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r8",
+    "productId": "p110",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-15T12:00:00.000Z"
+  },
+  {
+    "id": "p110-r9",
+    "productId": "p110",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-08T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r1",
+    "productId": "p112",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-09-19T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r2",
+    "productId": "p112",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "B. A.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r3",
+    "productId": "p112",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-11T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r4",
+    "productId": "p112",
+    "rating": 5,
+    "title": "Çok beğendik",
+    "text": "Evde herkes sevdi.",
+    "author": "S. K.",
+    "createdAt": "2026-09-27T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r5",
+    "productId": "p112",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-13T12:00:00.000Z"
+  },
+  {
+    "id": "p112-r6",
+    "productId": "p112",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r1",
+    "productId": "p113",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "M. D.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r2",
+    "productId": "p113",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "E. T.",
+    "createdAt": "2026-09-08T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r3",
+    "productId": "p113",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "E. T.",
+    "createdAt": "2026-09-22T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r4",
+    "productId": "p113",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "B. A.",
+    "createdAt": "2026-09-24T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r5",
+    "productId": "p113",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "B. A.",
+    "createdAt": "2026-11-03T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r6",
+    "productId": "p113",
+    "rating": 3,
+    "title": "Fena değil",
+    "text": "Bana biraz yoğun geldi ama kalitesi iyi.",
+    "author": "D. Ş.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r7",
+    "productId": "p113",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "E. T.",
+    "createdAt": "2026-11-17T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r8",
+    "productId": "p113",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "C. Ö.",
+    "createdAt": "2026-11-27T12:00:00.000Z"
+  },
+  {
+    "id": "p113-r9",
+    "productId": "p113",
+    "rating": 4,
+    "title": "Fiyatına göre iyi",
+    "text": "İndirimdeyken almak mantıklı.",
+    "author": "A. Y.",
+    "createdAt": "2026-11-19T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r1",
+    "productId": "p114",
+    "rating": 2,
+    "title": "Bana göre değil",
+    "text": "Beklentimi karşılamadı.",
+    "author": "M. D.",
+    "createdAt": "2026-11-01T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r2",
+    "productId": "p114",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "Z. G.",
+    "createdAt": "2026-11-12T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r3",
+    "productId": "p114",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-09T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r4",
+    "productId": "p114",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "C. Ö.",
+    "createdAt": "2026-10-05T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r5",
+    "productId": "p114",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "D. Ş.",
+    "createdAt": "2026-11-16T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r6",
+    "productId": "p114",
+    "rating": 4,
+    "title": "Güzel",
+    "text": "Genel olarak beğendim, kargo bir gün gecikti.",
+    "author": "B. A.",
+    "createdAt": "2026-10-02T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r7",
+    "productId": "p114",
+    "rating": 5,
+    "title": "Tekrar alırım",
+    "text": "İkinci siparişim, yine memnun kaldım.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-03T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r8",
+    "productId": "p114",
+    "rating": 5,
+    "title": "",
+    "text": "Spor çantamın değişmez parçası oldu.",
+    "author": "A. Y.",
+    "createdAt": "2026-09-14T12:00:00.000Z"
+  },
+  {
+    "id": "p114-r9",
+    "productId": "p114",
+    "rating": 5,
+    "title": "Beklediğimden iyi",
+    "text": "Paketleme özenliydi, ürün açıklamadaki gibi geldi.",
+    "author": "A. Y.",
+    "createdAt": "2026-10-10T12:00:00.000Z"
+  }
+]

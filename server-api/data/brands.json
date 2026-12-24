@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "prisma",
+    "name": "PRISMA",
+    "color": "#111111",
+    "description": "Düşük kalorili hidrasyon içecekleri ve elektrolit ürünleri.",
+    "productCount": 37
+  },
+  {
+    "slug": "voltera",
+    "name": "VOLTERA",
+    "color": "#e11d48",
+    "description": "Yoğun tempolu günler için kafeinli içecekler.",
+    "productCount": 7
+  },
+  {
+    "slug": "akuva",
+    "name": "AKUVA",
+    "color": "#0284c7",
+    "description": "Vitamin ve mineral eklenmiş aromalı sular.",
+    "productCount": 10
+  },
+  {
+    "slug": "kinetra",
+    "name": "KINETRA",
+    "color": "#7c3aed",
+    "description": "Antrenman sonrası protein ve amino asit ürünleri.",
+    "productCount": 16
+  },
+  {
+    "slug": "solvia",
+    "name": "SOLVIA",
+    "color": "#ea580c",
+    "description": "Suya atılan elektrolit ve vitamin tabletleri.",
+    "productCount": 11
+  },
+  {
+    "slug": "zirvefit",
+    "name": "ZIRVEFIT",
+    "color": "#15803d",
+    "description": "Doğa sporları için bar ve toz içecekler.",
+    "productCount": 12
+  },
+  {
+    "slug": "meyvana",
+    "name": "MEYVANA",
+    "color": "#db2777",
+    "description": "Meyve ağırlıklı, ilave şekersiz tarifler.",
+    "productCount": 7
+  },
+  {
+    "slug": "depomata",
+    "name": "DEPOMATA",
+    "color": "#334155",
+    "description": "Matara, shaker ve spor aksesuarları.",
+    "productCount": 14
+  }
+]

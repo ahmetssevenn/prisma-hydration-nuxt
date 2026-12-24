@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "hidrasyon-icecekleri",
+    "name": "Hidrasyon İçecekleri",
+    "description": "Elektrolit, vitamin ve hindistan cevizi suyu içeren, kafeinsiz sporcu içecekleri.",
+    "image": "/images/products/prisma-hydration-cilek-karpuz-500-ml-1.svg",
+    "productCount": 13
+  },
+  {
+    "slug": "enerji-icecekleri",
+    "name": "Enerji İçecekleri",
+    "description": "Kafeinli gazlı içecekler. 18 yaş altı, hamile ve emziren kişiler için uygun değildir.",
+    "image": "/images/products/prisma-energy-mavi-ahududu-330-ml-1.svg",
+    "productCount": 12
+  },
+  {
+    "slug": "toz-icecekler",
+    "name": "Toz İçecekler",
+    "description": "Suyla karıştırılan hidrasyon ve performans tozları.",
+    "image": "/images/products/prisma-hydration-stick-cilek-karpuz-16-adet-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "elektrolit-tabletleri",
+    "name": "Elektrolit Tabletleri",
+    "description": "Bir bardak suda çözünen elektrolit ve vitamin tabletleri.",
+    "image": "/images/products/solvia-elektrolit-limon-misket-20-tablet-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "protein-icecekleri",
+    "name": "Protein İçecekleri",
+    "description": "İçime hazır, yüksek proteinli sütlü içecekler.",
+    "image": "/images/products/kinetra-protein-shake-cikolata-330-ml-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "protein-barlar",
+    "name": "Protein Barlar",
+    "description": "Antrenman çantasında taşınabilen lifli ve proteinli barlar.",
+    "image": "/images/products/zirvefit-protein-bar-cikolata-50-g-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "vitaminli-sular",
+    "name": "Vitaminli Sular",
+    "description": "Şekersiz, hafif aromalı ve vitaminli sular.",
+    "image": "/images/products/akuva-vitaminli-su-nane-limon-500-ml-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "avantajli-paketler",
+    "name": "Avantajlı Paketler",
+    "description": "Birden fazla tadı bir arada denemek isteyenler için karma kutular.",
+    "image": "/images/products/prisma-hos-geldin-paketi-buzlu-lolipop-3-adet-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "mataralar",
+    "name": "Mataralar",
+    "description": "Sızdırmaz kapaklı çelik termoslar ve BPA içermeyen shaker’lar.",
+    "image": "/images/products/depomata-celik-matara-siyah-750-ml-1.svg",
+    "productCount": 11
+  },
+  {
+    "slug": "spor-aksesuarlari",
+    "name": "Spor Aksesuarları",
+    "description": "Havlu, çanta ve şapka gibi antrenman tamamlayıcıları.",
+    "image": "/images/products/depomata-spor-havlusu-siyah-1.svg",
+    "productCount": 12
+  }
+]

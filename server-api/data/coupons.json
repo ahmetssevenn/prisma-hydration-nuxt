@@ -1,0 +1,12 @@
+[
+  {
+    "code": "PRISMA10",
+    "percent": 10,
+    "minTotal": 0
+  },
+  {
+    "code": "TAKIM15",
+    "percent": 15,
+    "minTotal": 1500
+  }
+]

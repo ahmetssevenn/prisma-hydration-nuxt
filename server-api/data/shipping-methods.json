@@ -1,0 +1,20 @@
+[
+  {
+    "id": "standart",
+    "name": "Standart Kargo",
+    "description": "2-4 iş günü içinde teslim",
+    "price": 0
+  },
+  {
+    "id": "hizli",
+    "name": "Hızlı Kargo",
+    "description": "Ertesi iş günü teslim",
+    "price": 79
+  },
+  {
+    "id": "randevulu",
+    "name": "Randevulu Teslimat",
+    "description": "Seçtiğiniz gün 18.00-22.00 arası",
+    "price": 119
+  }
+]

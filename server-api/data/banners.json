@@ -1,0 +1,92 @@
+[
+  {
+    "id": "hero-1",
+    "placement": "hero",
+    "image": "/images/scenes/hero-1.svg",
+    "mobileImage": "/images/scenes/hero-1-mobil.svg",
+    "alt": "serinliği yeniden keşfet",
+    "href": "/tum-urunler",
+    "buttonLabel": "ALIŞVERİŞE BAŞLA"
+  },
+  {
+    "id": "hero-2",
+    "placement": "hero",
+    "image": "/images/scenes/hero-2.svg",
+    "mobileImage": "/images/scenes/hero-2-mobil.svg",
+    "alt": "gece yarısı serisi",
+    "href": "/kategori/hidrasyon-icecekleri",
+    "buttonLabel": "ALIŞVERİŞE BAŞLA"
+  },
+  {
+    "id": "hero-3",
+    "placement": "hero",
+    "image": "/images/scenes/hero-3.svg",
+    "mobileImage": "/images/scenes/hero-3-mobil.svg",
+    "alt": "yaz bitmesin",
+    "href": "/kampanyalar",
+    "buttonLabel": "ALIŞVERİŞE BAŞLA"
+  },
+  {
+    "id": "kategori-1",
+    "placement": "category",
+    "image": "/images/scenes/kategori-1.svg",
+    "mobileImage": null,
+    "alt": "mavi ahududu",
+    "href": "/urun/prisma-hydration-mavi-ahududu-500-ml",
+    "buttonLabel": null
+  },
+  {
+    "id": "kategori-2",
+    "placement": "category",
+    "image": "/images/scenes/kategori-2.svg",
+    "mobileImage": null,
+    "alt": "enerjini seç",
+    "href": "/kategori/enerji-icecekleri",
+    "buttonLabel": "ALIŞVERİŞE BAŞLA"
+  },
+  {
+    "id": "kategori-3",
+    "placement": "category",
+    "image": "/images/scenes/kategori-3.svg",
+    "mobileImage": null,
+    "alt": "takım paketi",
+    "href": "/kategori/avantajli-paketler",
+    "buttonLabel": null
+  },
+  {
+    "id": "galeri-1",
+    "placement": "gallery",
+    "image": "/images/scenes/galeri-1.svg",
+    "mobileImage": null,
+    "alt": "her an yanında",
+    "href": "/tum-urunler",
+    "buttonLabel": null
+  },
+  {
+    "id": "galeri-2",
+    "placement": "gallery",
+    "image": "/images/scenes/galeri-2.svg",
+    "mobileImage": null,
+    "alt": "kar topu",
+    "href": "/urun/prisma-hydration-kar-topu-500-ml",
+    "buttonLabel": null
+  },
+  {
+    "id": "galeri-3",
+    "placement": "gallery",
+    "image": "/images/scenes/galeri-3.svg",
+    "mobileImage": null,
+    "alt": "gece yarısı",
+    "href": "/urun/prisma-hydration-gece-yarisi-500-ml",
+    "buttonLabel": null
+  },
+  {
+    "id": "galeri-4",
+    "placement": "gallery",
+    "image": "/images/scenes/galeri-4.svg",
+    "mobileImage": null,
+    "alt": "buzlu lolipop",
+    "href": "/urun/prisma-hydration-buzlu-lolipop-500-ml",
+    "buttonLabel": null
+  }
+]
