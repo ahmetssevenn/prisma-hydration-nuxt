@@ -1,10 +1,10 @@
 <script setup lang="ts">
-/** SAYFA: Gizlilik Politikası (SSG). */
+/** SAYFA: Gizlilik Sözleşmesi (SSG). */
 import { PRIVACY } from '~/utils/infoPages'
 
-usePageSeo({ title: 'Gizlilik Politikası', description: 'Hangi verileri, neden sakladığımız.' })
+usePageSeo({ title: 'Gizlilik Sözleşmesi', description: 'Hangi verileri, neden sakladığımız.' })
 </script>
 
 <template>
-  <InfoArticle title="Gizlilik Politikası" :sections="PRIVACY" />
+  <InfoArticle title="Gizlilik Sözleşmesi" :sections="PRIVACY" />
 </template>

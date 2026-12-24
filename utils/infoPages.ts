@@ -1,5 +1,5 @@
 /** Bilgilendirme sayfalarının metinleri. Hedef siteden kopyalanmamış, bu proje için yazılmış örneklerdir. */
-import type { InfoSection } from '~/types'
+import type { Banner, InfoSection } from '~/types'
 
 const section = (heading: string, ...paragraphs: string[]): InfoSection => ({ heading, paragraphs })
 
@@ -48,10 +48,30 @@ export const FAQ = [
   { question: 'Gerçekten ödeme alınıyor mu?', answer: 'Hayır. Bu bir ders projesidir, ödeme adımı simülasyondur.' },
 ]
 
-const flavour = (slug: string, label: string) => ({ slug: `prisma-hydration-${slug}-500-ml`, label })
-export const ATHLETES = [
-  { name: 'Deniz K.', sport: 'Uzun mesafe koşusu', color: '#0b61c4', favorite: flavour('mavi-serinlik', 'Mavi Serinlik') },
-  { name: 'Ekin A.', sport: 'Basketbol', color: '#d3134a', favorite: flavour('cilek-karpuz', 'Çilek Karpuz') },
-  { name: 'Rüzgâr T.', sport: 'Rüzgâr sörfü', color: '#f0561d', favorite: flavour('tropik-firtina', 'Tropik Fırtına') },
-  { name: 'Umut S.', sport: 'Tırmanış', color: '#4c1d95', favorite: flavour('gece-yarisi', 'Gece Yarısı') },
+export const MEMBERSHIP: InfoSection[] = [
+  section('Taraflar', 'Bu metin, üyelik sözleşmesinin sitede nasıl sunulduğunu gösteren örnektir; hukuki geçerliliği yoktur.'),
+  section('Üyeliğin başlaması', 'Kayıt formunu doldurup bu metni onayladığınızda hesabınız açılır.', 'Kayıtta verdiğiniz bilgilerin doğru olması sizin sorumluluğunuzdadır.'),
+  section('Hesabın kullanımı', 'Hesabınız kişiseldir. Şifrenizin gizliliğini korumak size aittir.'),
+  section('Üyeliğin sona ermesi', 'Hesabınızı kullanmayı dilediğiniz zaman bırakabilirsiniz.'),
+]
+export const ORDER_HELP: InfoSection[] = [
+  section('Paketinizi teslim alırken', 'Kargo görevlisi yanınızdayken kutuyu kontrol edin. Ezilme, açılma veya eksik varsa teslim almadan önce tutanak tutturun.'),
+  section('Yardıma mı ihtiyacınız var?', 'Sipariş numaranızla birlikte iletişim formundan bize yazabilirsiniz.'),
+]
+
+const athlete = (id: string, name: string, sport: string, flavour: string): Banner => ({
+  id,
+  placement: 'gallery',
+  image: `/images/scenes/${id}.svg`,
+  mobileImage: null,
+  alt: `${name}, ${sport}`,
+  href: `/urun/prisma-hydration-${flavour}-500-ml`,
+  buttonLabel: 'Daha Fazla',
+})
+/** Kurgusal kadro. Bağlantı, sporcunun favori ürününe gider. */
+export const ATHLETES: Banner[] = [
+  athlete('takim-1', 'Deniz K.', 'uzun mesafe koşusu', 'mavi-serinlik'),
+  athlete('takim-2', 'Ekin A.', 'basketbol', 'cilek-karpuz'),
+  athlete('takim-3', 'Rüzgâr T.', 'rüzgâr sörfü', 'tropik-firtina'),
+  athlete('takim-4', 'Umut S.', 'tırmanış', 'gece-yarisi'),
 ]

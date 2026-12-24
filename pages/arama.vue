@@ -10,6 +10,6 @@ useHead({ meta: [{ name: 'robots', content: 'noindex' }] })
 <template>
   <div>
     <ProductListing v-if="q" :title="title" />
-    <div v-else class="container"><EmptyState title="Ne aramıştınız?" text="Üst menüdeki arama simgesinden ürün, kategori veya marka arayabilirsiniz." action-label="TÜM ÜRÜNLER" /></div>
+    <div v-else class="container"><h1 class="sr-only">Arama</h1><EmptyState title="Ne aramıştınız?" text="Üst menüdeki arama simgesinden ürün, kategori veya marka arayabilirsiniz." action-label="TÜM ÜRÜNLER" /></div>
   </div>
 </template>

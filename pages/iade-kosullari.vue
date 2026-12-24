@@ -1,10 +1,10 @@
 <script setup lang="ts">
-/** SAYFA: İptal ve İade Koşulları (SSG). */
+/** SAYFA: İptal & İade Politikası (SSG). */
 import { RETURNS } from '~/utils/infoPages'
 
-usePageSeo({ title: 'İptal ve İade Koşulları', description: 'İptal, iade ve değişim adımları.' })
+usePageSeo({ title: 'İptal & İade Politikası', description: 'İptal, iade ve değişim adımları.' })
 </script>
 
 <template>
-  <InfoArticle title="İptal ve İade Koşulları" :sections="RETURNS" />
+  <InfoArticle title="İptal & İade Politikası" :sections="RETURNS" />
 </template>

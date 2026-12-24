@@ -12,6 +12,7 @@ const STATIC_PAGES = [
   '/gizlilik-politikasi',
   '/iade-kosullari',
   '/kullanim-kosullari',
+  '/uyelik-sozlesmesi',
   '/mesafeli-satis-sozlesmesi',
   '/kvkk-aydinlatma-metni',
   '/ticari-elektronik-ileti-onayi',
@@ -57,7 +58,6 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'tr' },
-      titleTemplate: '%s | PRISMA',
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
     pageTransition: { name: 'page', mode: 'out-in' },

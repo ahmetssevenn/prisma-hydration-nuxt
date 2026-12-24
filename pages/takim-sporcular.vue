@@ -2,54 +2,34 @@
 /** SAYFA: Team+ sporcular (SSG). Kişiler kurgusaldır. */
 import { ATHLETES } from '~/utils/infoPages'
 
-usePageSeo({ title: 'Team+ Sporcular', description: 'PRISMA Team+ kadrosundaki kurgusal sporcular.' })
+usePageSeo({ title: 'Team+ Sporcular', description: 'PRISMA Team+ kadrosundaki kurgusal sporcular.', image: '/images/scenes/takim-hero.svg' })
 </script>
 
 <template>
-  <InfoArticle title="Team+ Sporcular" intro="Aşağıdaki kadro bu proje için uydurulmuştur; gerçek kişilerle ilgisi yoktur.">
-    <ul class="athletes">
-      <li v-for="athlete in ATHLETES" :key="athlete.name">
-        <span class="athletes__avatar" :style="{ backgroundColor: athlete.color }" aria-hidden="true">{{ athlete.name[0] }}</span>
-        <strong>{{ athlete.name }}</strong>
-        <span>{{ athlete.sport }}</span>
-        <BaseLink :to="`/urun/${athlete.favorite.slug}`">Favorisi: {{ athlete.favorite.label }}</BaseLink>
-      </li>
-    </ul>
-  </InfoArticle>
+  <div>
+    <h1 class="sr-only">Team+ Sporcular</h1>
+    <div class="team-hero"><BaseImage src="/images/scenes/takim-hero.svg" mobile-src="/images/scenes/takim-hero-mobil.svg" alt="Team+ sporcular" fill eager /></div>
+    <ImageGallery :items="ATHLETES" />
+    <p class="container team-note">Kadro bu proje için uydurulmuştur; gerçek kişilerle ilgisi yoktur.</p>
+  </div>
 </template>
 
 <style scoped>
-.athletes {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 24px;
-  margin-top: 24px;
+.team-hero {
+  position: relative;
+  aspect-ratio: 5 / 2;
+  margin-bottom: 24px;
 }
 
-.athletes li {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  padding: 24px;
-  font-size: 14px;
-  background-color: #f7f7f7;
+.team-note {
+  padding: 8px 16px 32px;
+  font-size: 12px;
+  color: #6b6b6b;
 }
 
-.athletes__avatar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 96px;
-  height: 96px;
-  font-size: 40px;
-  font-weight: 900;
-  color: #fff;
-  border-radius: 50%;
-}
-
-.athletes a {
-  font-size: 13px;
-  text-decoration: underline;
+@media (max-width: 650px) {
+  .team-hero {
+    aspect-ratio: 10 / 11;
+  }
 }
 </style>

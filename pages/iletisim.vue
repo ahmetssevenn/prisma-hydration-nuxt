@@ -4,14 +4,7 @@ usePageSeo({ title: 'Bize Ulaşın', description: 'Soru ve önerileriniz için i
 </script>
 
 <template>
-  <InfoArticle title="Bize Ulaşın" intro="Soru ve önerileriniz için formu doldurun. Bu bir ders projesi olduğundan mesajlar gönderilmez.">
-    <div class="contact"><ContactForm /></div>
+  <InfoArticle title="Bize Ulaşın" variant="form" intro="Soru ve önerileriniz için formu doldurun. Bu bir ders projesi olduğundan mesajlar gönderilmez.">
+    <ContactForm />
   </InfoArticle>
 </template>
-
-<style scoped>
-.contact {
-  max-width: 560px;
-  margin-top: 24px;
-}
-</style>

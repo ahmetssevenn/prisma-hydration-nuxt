@@ -1,10 +1,10 @@
 <script setup lang="ts">
-/** SAYFA: Biz Kimiz (SSG). */
+/** SAYFA: Hakkımızda (SSG). */
 import { ABOUT } from '~/utils/infoPages'
 
-usePageSeo({ title: 'Biz Kimiz', description: 'PRISMA projesi ve kurgusal markamız hakkında.' })
+usePageSeo({ title: 'Hakkımızda', description: 'PRISMA projesi ve kurgusal markamız hakkında.' })
 </script>
 
 <template>
-  <InfoArticle title="Biz Kimiz" :sections="ABOUT" />
+  <InfoArticle title="Hakkımızda" :sections="ABOUT" variant="about" />
 </template>

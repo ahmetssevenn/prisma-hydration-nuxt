@@ -5,7 +5,7 @@ const api = useApi()
 const { data: brand, error } = await useLazyAsyncData(`brand:${slug}`, () => api.getBrand(slug))
 useNotFound(error, 'Marka')
 
-usePageSeo({ title: () => brand.value?.name ?? 'Marka', description: () => brand.value?.description ?? '' })
+usePageSeo({ title: () => (brand.value ? `${brand.value.name} Ürünleri` : 'Marka'), description: () => brand.value?.description ?? '' })
 </script>
 
 <template>
