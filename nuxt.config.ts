@@ -85,5 +85,8 @@ export default defineNuxtConfig({
   // Yalnızca bilgilendirme sayfaları statik üretilir; katalog sayfaları API'ye ihtiyaç duyar.
   nitro: { prerender: { crawlLinks: false, routes: STATIC_PAGES } },
 
+  // Rota adları ve parametreleri de tiplenir: useRoute("urun-slug").params.slug
+  experimental: { typedPages: true },
+
   typescript: { strict: true },
 })
