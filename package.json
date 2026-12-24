@@ -18,8 +18,9 @@
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck",
     "test": "vitest run",
+    "test:rules": "vitest run --mode=rules",
     "data": "tsx scripts/generate-data.ts",
-    "emulators": "npx firebase-tools@16 emulators:start --only auth,firestore --project demo-prisma",
+    "emulators": "npx firebase-tools@14 emulators:start --only auth,firestore --project demo-prisma",
     "seed": "tsx --env-file-if-exists=.env scripts/seed-firebase.ts"
   },
   "dependencies": {
