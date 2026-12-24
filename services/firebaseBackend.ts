@@ -10,7 +10,7 @@ import {
   signOut,
 } from 'firebase/auth'
 import type { User } from 'firebase/auth'
-import { collection, connectFirestoreEmulator, deleteDoc, doc, getDoc, getDocs, getFirestore, query, setDoc, where } from 'firebase/firestore'
+import { collection, connectFirestoreEmulator, deleteDoc, disableNetwork, doc, enableNetwork, getDoc, getDocs, getFirestore, query, setDoc, where } from 'firebase/firestore'
 import type { AuthUser, CollectionMap, CollectionName } from '~/types'
 import { BackendError } from './backend'
 import type { UserBackend } from './backend'
@@ -50,6 +50,12 @@ export function createFirebaseBackend(options: FirebaseOptions, useEmulator: boo
   if (useEmulator) {
     connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true })
     connectFirestoreEmulator(firestore, '127.0.0.1', 8080)
+    // Emülatör HTTP/1.1 kullanır: tarayıcının geri tuşu için sakladığı eski sayfalar bağlantılarını
+    // bırakmazsa altı bağlantı sınırı dolar ve yeni yazmalar bekler. Gerçek Firestore'da (HTTP/2) bu sorun yoktur.
+    if (typeof window !== 'undefined') {
+      window.addEventListener('pagehide', () => void disableNetwork(firestore))
+      window.addEventListener('pageshow', (event) => event.persisted && void enableNetwork(firestore))
+    }
   }
 
   return {
