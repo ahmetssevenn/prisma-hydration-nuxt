@@ -1,0 +1,46 @@
+{
+  "name": "prisma-hydration-nuxt",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Web Programlama dönem projesi: e-ticaret ön yüz klonu (Nuxt 3, Pinia, Express, Firebase)",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "api": "tsx watch server-api/index.ts",
+    "api:start": "tsx server-api/index.ts",
+    "dev": "nuxt dev",
+    "dev:all": "concurrently -k -n api,web -c yellow,green \"npm:api\" \"npm:dev\"",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "node .output/server/index.mjs",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "data": "tsx scripts/generate-data.ts",
+    "emulators": "npx firebase-tools@16 emulators:start --only auth,firestore --project demo-prisma",
+    "seed": "tsx --env-file-if-exists=.env scripts/seed-firebase.ts"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "@pinia/nuxt": "^1.0.4",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "nuxt": "^3.21.11",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.4"
+  }
+}
