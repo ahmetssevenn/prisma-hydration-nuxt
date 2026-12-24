@@ -45,7 +45,7 @@ describe('TypeScript', () => {
   })
 
   it('bütün bileşenler <script setup lang="ts"> kullanıyor', () => {
-    const vue = sources.filter((file) => file.endsWith('.vue') && file !== 'app.vue')
+    const vue = sources.filter((file) => file.endsWith('.vue'))
     expect(vue.filter((file) => !readFileSync(file, 'utf8').includes('<script setup lang="ts">'))).toEqual([])
   })
 })
