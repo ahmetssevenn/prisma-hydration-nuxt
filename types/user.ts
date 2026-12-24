@@ -12,6 +12,8 @@ export interface UserProfile {
   firstName: string
   lastName: string
   phone: string
+  /** Ticari elektronik ileti onayı */
+  marketingConsent?: boolean
   createdAt: string
 }
 

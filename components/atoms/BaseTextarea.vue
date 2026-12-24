@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /** ATOM: çok satırlı metin kutusu. */
 const model = defineModel<string>({ default: '' })
-withDefaults(defineProps<{ rows?: number; invalid?: boolean }>(), { rows: 4 })
+withDefaults(defineProps<{ rows?: number; invalid?: boolean }>(), { rows: 5 })
 </script>
 
 <template>
@@ -12,10 +12,12 @@ withDefaults(defineProps<{ rows?: number; invalid?: boolean }>(), { rows: 4 })
 .base-textarea {
   display: block;
   width: 100%;
-  padding: 12px;
+  padding: 6px 0;
   font-size: 14px;
   color: #232323;
-  border: 1px solid #dfe2e6;
+  border: 0;
+  border-bottom: 1px solid #dfe2e6;
+  border-radius: 0;
   outline: none;
   resize: vertical;
 }

@@ -17,7 +17,7 @@ const onSubmit = () => submit(({ title, text }) => props.save({ rating: rating.v
         <BaseIcon name="star" :size="24" :color="n <= rating ? '#000' : '#cbd3e3'" />
       </button>
     </fieldset>
-    <FormField v-model="values.title" label="Başlık (isteğe bağlı)" maxlength="80" />
+    <FormField v-model="values.title" label="Başlık" optional maxlength="80" />
     <FormField v-model="values.text" label="Yorumunuz" multiline maxlength="1000" :error="errors.text" @blur="validateField('text')" />
     <p v-if="formError" class="form-error" role="alert">{{ formError }}</p>
     <BaseButton type="submit" variant="black" :loading="submitting">Yorumu gönder</BaseButton>

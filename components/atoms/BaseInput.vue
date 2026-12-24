@@ -64,12 +64,14 @@ withDefaults(
 }
 
 .base-input--form {
-  height: 48px;
-  padding: 0 12px;
+  height: 32px;
+  padding: 0;
   font-size: 14px;
   color: #232323;
-  background-color: #fff;
-  border: 1px solid #dfe2e6;
+  background-color: transparent;
+  border: 0;
+  border-bottom: 1px solid #dfe2e6;
+  border-radius: 0;
 }
 
 .base-input--form:focus {

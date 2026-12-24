@@ -1,12 +1,18 @@
 <script setup lang="ts">
-/** ŞABLON: giriş, kayıt ve şifre sıfırlama için sade, ortalanmış düzen. */
+/** ŞABLON: giriş, kayıt ve şifre sıfırlama. Header ile footer arasında sekmeli dar form sütunu. */
+import { AUTH_TABS } from '~/utils/siteContent'
+
+const route = useRoute()
 </script>
 
 <template>
   <div class="auth-layout">
-    <BaseLogo :width="140" />
-    <main class="auth-layout__box"><slot /></main>
-    <BaseLink to="/" class="auth-layout__back">Alışverişe dön</BaseLink>
+    <SiteHeader />
+    <main class="auth-layout__box">
+      <AuthTabs :tabs="AUTH_TABS" :current="route.path" />
+      <slot />
+    </main>
+    <SiteFooter />
   </div>
 </template>
 
@@ -14,28 +20,20 @@
 .auth-layout {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 24px;
   min-height: 100vh;
-  padding: 48px 16px;
-  background-color: var(--color-soft-bg);
 }
 
 .auth-layout__box {
+  flex: 1;
   width: 100%;
-  max-width: 480px;
-  padding: 32px;
-  background-color: #fff;
+  max-width: 392px;
+  margin: 0 auto;
+  padding: 80px 16px 48px;
 }
 
-.auth-layout__back {
-  font-size: 14px;
-  text-decoration: underline;
-}
-
-@media (max-width: 480px) {
+@media (max-width: 650px) {
   .auth-layout__box {
-    padding: 20px;
+    padding-top: 40px;
   }
 }
 </style>

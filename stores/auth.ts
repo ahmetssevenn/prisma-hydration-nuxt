@@ -3,9 +3,9 @@ import type { AuthUser, UserProfile } from '~/types'
 export interface RegisterInput {
   firstName: string
   lastName: string
-  phone: string
   email: string
   password: string
+  marketingConsent: boolean
 }
 
 export const useAuthStore = defineStore('auth', () => {
@@ -48,7 +48,8 @@ export const useAuthStore = defineStore('auth', () => {
       email: created.email,
       firstName: input.firstName,
       lastName: input.lastName,
-      phone: input.phone,
+      phone: '',
+      marketingConsent: input.marketingConsent,
       createdAt: new Date().toISOString(),
     }
     await backend.setDocument('users', created.uid, newProfile)
