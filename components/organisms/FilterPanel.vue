@@ -24,7 +24,7 @@ const hasFilter = computed(() => props.selectedBrands.length > 0 || props.inStoc
 
 <template>
   <div>
-    <FilterGroup title="Kategoriler">
+    <FilterGroup title="Alt Kategoriler">
       <BaseLink v-for="category in facets.categories" :key="category.slug" :to="`/kategori/${category.slug}`" class="filter-panel__link">
         {{ category.name }} <span>( {{ category.count }} )</span>
       </BaseLink>

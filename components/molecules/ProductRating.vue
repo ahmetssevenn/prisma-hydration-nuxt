@@ -21,7 +21,8 @@ withDefaults(defineProps<{ rating: number; count: number; starSize?: number }>()
 }
 
 .product-rating__count {
-  margin: 4px 0 0 8px;
+  margin: 4px 0 0 6px;
+  letter-spacing: -0.02em;
   font-size: 12px;
   font-weight: 300;
   line-height: 16px;

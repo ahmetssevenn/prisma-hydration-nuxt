@@ -11,23 +11,7 @@ const link = (label: string, href: string): NavigationLink => ({ label, href })
 
 export const NAV_LINKS: NavigationLink[] = [
   link('Anasayfa', '/'),
-  {
-    ...link('Ürünler', '/tum-urunler'),
-    children: [
-      link('Hidrasyon İçecekleri', '/kategori/hidrasyon-icecekleri'),
-      link('Enerji İçecekleri', '/kategori/enerji-icecekleri'),
-      link('Toz İçecekler', '/kategori/toz-icecekler'),
-      link('Elektrolit Tabletleri', '/kategori/elektrolit-tabletleri'),
-      link('Protein İçecekleri', '/kategori/protein-icecekleri'),
-      link('Protein Barlar', '/kategori/protein-barlar'),
-      link('Vitaminli Sular', '/kategori/vitaminli-sular'),
-      link('Avantajlı Paketler', '/kategori/avantajli-paketler'),
-      link('Mataralar', '/kategori/mataralar'),
-      link('Spor Aksesuarları', '/kategori/spor-aksesuarlari'),
-      link('Markalar', '/markalar'),
-      link('Kampanyalar', '/kampanyalar'),
-    ],
-  },
+  link('Ürünler', '/tum-urunler'),
   link('Bize Ulaşın', '/iletisim'),
   { ...link('Hakkımızda', '/hakkimizda'), children: [link('Team+ Sporcular', '/takim-sporcular'), link('Biz Kimiz', '/hakkimizda')] },
 ]
@@ -40,11 +24,12 @@ export const FOOTER_GROUPS: LinkGroup[] = [
     title: 'Sözleşmeler',
     links: [
       link('Mesafeli Satış Sözleşmesi', '/mesafeli-satis-sozlesmesi'),
-      link('İptal & İade Koşulları', '/iade-kosullari'),
-      link('Gizlilik Politikası', '/gizlilik-politikasi'),
+      link('İptal & İade Politikası', '/iade-kosullari'),
+      link('Gizlilik Sözleşmesi', '/gizlilik-politikasi'),
       link('Ticari Elektronik İleti Onayı', '/ticari-elektronik-ileti-onayi'),
-      link('Kullanım Koşulları', '/kullanim-kosullari'),
+      link('Üyelik Sözleşmesi', '/uyelik-sozlesmesi'),
       link('KVKK Aydınlatma Metni', '/kvkk-aydinlatma-metni'),
+      link('Kullanım Koşulları', '/kullanim-kosullari'),
     ],
   },
 ]
@@ -77,3 +62,5 @@ export const ORDER_STATUS: Record<OrderStatus, { label: string; tone: 'neutral' 
   shipped: { label: 'Kargoda', tone: 'neutral' },
   delivered: { label: 'Teslim edildi', tone: 'success' },
 }
+
+export const AUTH_TABS = [link('Üye Girişi', '/giris'), link('Üye Ol', '/kayit')]

@@ -7,9 +7,9 @@ const cart = useCartStore()
 const auth = useAuthStore()
 
 /** Üyeyi hesabına götürür, misafire giriş penceresini açar */
-async function openAccount(path: string) {
+async function openAccount() {
   await auth.init()
-  if (auth.isLoggedIn) await navigateTo(path)
+  if (auth.isLoggedIn) await navigateTo('/hesabim')
   else ui.open('login')
 }
 </script>
@@ -30,8 +30,7 @@ async function openAccount(path: string) {
           <HeaderActions
             :cart-count="cart.count"
             @search="ui.open('search')"
-            @account="openAccount('/hesabim')"
-            @favorites="openAccount('/hesabim/favoriler')"
+            @account="openAccount"
             @cart="ui.open('cart')"
           />
         </div>

@@ -39,6 +39,11 @@ const shareUrl = computed(() => `https://wa.me/?text=${encodeURIComponent(props.
 
     <VariantSelect v-if="product.variants.length > 1" v-model="variantId" :label="product.variantLabel" :variants="product.variants" class="product-info__variants" />
 
+    <div v-if="!compact" class="product-info__share">
+      Paylaş:
+      <BaseLink :to="shareUrl" aria-label="WhatsApp ile paylaş"><BaseIcon name="whatsapp" :size="25" /></BaseLink>
+    </div>
+
     <div class="product-info__buy">
       <template v-if="inStock">
         <div class="product-info__row">
@@ -46,17 +51,13 @@ const shareUrl = computed(() => `https://wa.me/?text=${encodeURIComponent(props.
           <span v-if="variant && variant.stock < 10" class="product-info__low">Son {{ variant.stock }} ürün</span>
         </div>
         <BaseButton variant="black" size="lg" block @click="addAndShowCart(product, variant, quantity)">Sepete Ekle</BaseButton>
-        <BaseButton variant="outline" size="lg" block @click="buyNow"><BaseIcon name="flash" :size="20" /> Hızlı Öde</BaseButton>
       </template>
       <BaseButton v-else variant="soft" size="lg" block class="product-info__notify" @click="toast.info('Ürün stoğa girince haber vereceğiz (simülasyon).')">Stoğa Gelince Haber Ver</BaseButton>
+      <BaseButton variant="outline" size="lg" block :disabled="!inStock" @click="buyNow"><BaseIcon name="flash" :size="20" /> Hızlı Öde</BaseButton>
     </div>
 
     <BaseLink v-if="compact" :to="`/urun/${product.slug}`" class="product-info__detail">Ürün detayına git</BaseLink>
     <template v-else>
-      <div class="product-info__share">
-        Paylaş:
-        <BaseLink :to="shareUrl" aria-label="WhatsApp ile paylaş"><BaseIcon name="whatsapp" :size="25" /></BaseLink>
-      </div>
       <div class="product-info__refund"><FeatureItem v-for="feature in PRODUCT_FEATURES" :key="feature.text" v-bind="feature" layout="row" /></div>
       <section class="product-info__description">
         <h2>Ürün Açıklaması</h2>
@@ -145,6 +146,7 @@ const shareUrl = computed(() => `https://wa.me/?text=${encodeURIComponent(props.
 
 .product-info__share {
   display: flex;
+  margin-top: 24px;
   align-items: center;
   gap: 8px;
 }
