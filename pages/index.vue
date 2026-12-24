@@ -5,7 +5,7 @@ const api = useApi()
 const { data, error, refresh } = await useLazyAsyncData('home', async () => {
   const [banners, hydration, bestSellers] = await Promise.all([
     api.getBanners(),
-    api.getProducts({ category: 'hidrasyon-icecekleri', sort: 'oldest', limit: 10 }),
+    api.getProducts({ category: 'hidrasyon-icecekleri', sort: 'newest', limit: 10 }),
     api.getBestSellers(),
   ])
   return {
@@ -31,7 +31,7 @@ usePageSeo({ title: 'Hidrasyon ve Sporcu İçecekleri', description: 'Elektrolit
       <CategoryBannerSlider :banners="data.squares" />
       <ImageGallery :items="data.gallery" />
       <FeatureList />
-      <ProductSlider :products="data.bestSellers" title="Çok Satanlar" background="#f5f5f5" arrow-variant="boxed" />
+      <ProductSlider :products="data.bestSellers" background="#f5f5f5" arrow-variant="boxed" />
     </template>
   </div>
 </template>

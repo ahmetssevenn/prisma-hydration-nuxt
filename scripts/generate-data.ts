@@ -282,7 +282,7 @@ for (const category of CATEGORIES) {
         reviewCount: 0,
         barcode: `869${String(1_000_000_000 + index * 7919).slice(0, 10)}`,
         salesRank: between(1, 999),
-        createdAt: new Date(Date.UTC(2026, 0, 5 + index * 2, 9)).toISOString(),
+        createdAt: new Date(Date.UTC(2026, 0, 305 - index * 2, 9)).toISOString(),
       })
     }
   }
@@ -372,14 +372,23 @@ for (const s of squares) {
 }
 
 const gallery = [
-  { id: 'galeri-1', width: 1200, height: 640, from: '#f0561d', to: '#ffb238', headline: ['HER AN', 'YANINDA'], packs: hydration('Tropik Fırtına', 'Portakal Mango'), textAt: 'left' as const, href: '/tum-urunler' },
-  { id: 'galeri-2', width: 1000, height: 1080, from: '#5c79d6', to: '#c7f3ff', headline: ['KAR TOPU'], packs: hydration('Kar Topu', 'Mavi Serinlik'), textAt: 'top' as const, href: '/urun/prisma-hydration-kar-topu-500-ml' },
-  { id: 'galeri-3', width: 640, height: 640, from: '#4c1d95', to: '#0f0a1f', headline: ['GECE YARISI'], packs: hydration('Gece Yarısı'), textAt: 'top' as const, href: '/urun/prisma-hydration-gece-yarisi-500-ml' },
-  { id: 'galeri-4', width: 640, height: 640, from: '#4aa8ff', to: '#d92b4b', headline: ['BUZLU LOLİPOP'], packs: hydration('Buzlu Lolipop'), textAt: 'top' as const, href: '/urun/prisma-hydration-buzlu-lolipop-500-ml' },
+  { id: 'galeri-1', width: 1200, height: 640, from: '#f0561d', to: '#ffb238', headline: ['HER AN', 'YANINDA'], packs: hydration('Tropik Fırtına', 'Portakal Mango', 'Çilek Karpuz'), textAt: 'top' as const, safeWidth: 440, href: '/tum-urunler' },
+  { id: 'galeri-2', width: 1000, height: 1080, from: '#5c79d6', to: '#c7f3ff', headline: ['KAR TOPU'], packs: hydration('Kar Topu', 'Mavi Serinlik'), textAt: 'top' as const, safeWidth: 720, href: '/urun/prisma-hydration-kar-topu-500-ml' },
+  { id: 'galeri-3', width: 640, height: 640, from: '#4c1d95', to: '#0f0a1f', headline: ['GECE YARISI'], packs: hydration('Gece Yarısı'), textAt: 'top' as const, safeWidth: 420, href: '/urun/prisma-hydration-gece-yarisi-500-ml' },
+  { id: 'galeri-4', width: 640, height: 640, from: '#4aa8ff', to: '#d92b4b', headline: ['BUZLU LOLİPOP'], packs: hydration('Buzlu Lolipop'), textAt: 'top' as const, safeWidth: 420, href: '/urun/prisma-hydration-buzlu-lolipop-500-ml' },
 ]
 for (const g of gallery) {
   banners.push({ id: g.id, placement: 'gallery', image: sceneFile(g.id, g), mobileImage: null, alt: g.headline.join(' ').toLocaleLowerCase('tr-TR'), href: g.href, buttonLabel: null })
 }
+
+// Takım sayfasının görselleri (metinleri utils/infoPages.ts içinde)
+const team = { from: '#0b0b0b', to: '#6d28d9', headline: ['TEAM+', 'SPORCULAR'], packs: hydration('Mavi Serinlik', 'Çilek Karpuz', 'Tropik Fırtına', 'Gece Yarısı') }
+sceneFile('takim-hero', { ...team, width: 2000, height: 800, textAt: 'left' })
+sceneFile('takim-hero-mobil', { ...team, packs: team.packs.slice(0, 3), width: 800, height: 880, textAt: 'top' })
+sceneFile('takim-1', { width: 1200, height: 640, from: '#0f766e', to: '#2dd4bf', headline: ['DENİZ'], packs: hydration('Mavi Serinlik'), textAt: 'top', safeWidth: 440 })
+sceneFile('takim-2', { width: 1000, height: 1080, from: '#dc2626', to: '#7f1d1d', headline: ['EKİN'], packs: hydration('Çilek Karpuz'), textAt: 'top', safeWidth: 720 })
+sceneFile('takim-3', { width: 640, height: 640, from: '#f472b6', to: '#fb923c', headline: ['RÜZGÂR'], packs: hydration('Tropik Fırtına'), textAt: 'top', safeWidth: 420 })
+sceneFile('takim-4', { width: 640, height: 640, from: '#be185d', to: '#4c1d95', headline: ['UMUT'], packs: hydration('Gece Yarısı'), textAt: 'top', safeWidth: 420 })
 
 const isDiscounted = (p: Product) => p.variants[0]!.price < p.variants[0]!.listPrice
 const campaignScenes = [

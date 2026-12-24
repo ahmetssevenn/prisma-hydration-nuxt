@@ -106,6 +106,8 @@ export function productImages(art: PackArt): [string, string, string] {
 }
 
 export interface SceneOptions {
+  /** Görsel mobilde yanlardan kırpılıyorsa yazının sığacağı genişlik */
+  safeWidth?: number
   width: number
   height: number
   from: string
@@ -117,13 +119,13 @@ export interface SceneOptions {
 }
 
 /** Slider, banner, galeri ve kampanya görselleri */
-export function scene({ width, height, from, to, headline, packs, textAt }: SceneOptions): string {
+export function scene({ width, height, from, to, headline, packs, textAt, safeWidth }: SceneOptions): string {
   const unit = Math.min(width, height)
   const rays = [0.05, 0.35, 0.68]
     .map((x, i) => `<path d="M${width * x} 0 L${width * (x + 0.16)} 0 L${width * (x - 0.1)} ${height} L${width * (x - 0.3)} ${height}Z" fill="#fff" opacity="${0.07 + i * 0.03}"/>`)
     .join('')
   const longest = Math.max(1, ...headline.map((line) => line.length))
-  const textWidth = textAt === 'left' ? width * 0.4 : width * 0.86
+  const textWidth = textAt === 'left' ? width * 0.4 : (safeWidth ?? width * 0.86)
   const size = Math.min((textWidth / longest) * 1.42, unit * 0.2)
   const textX = textAt === 'left' ? width * 0.07 : width / 2
   const textY = textAt === 'left' ? height * 0.46 - ((headline.length - 1) * size) / 2 : height * 0.06 + size
