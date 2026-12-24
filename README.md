@@ -21,6 +21,8 @@ npm run dev:all
 - Site: http://localhost:3000
 - API: http://localhost:3001/api/health
 
+Kapı 3000 veya 3001 doluysa komut uyarıp durur; site büyük olasılıkla başka bir terminalde açıktır.
+
 `.env` olmadan site **demo modunda** açılır: hesap, sepet ve siparişler yalnızca o tarayıcıda saklanır. Giriş sayfasındaki "Test kullanıcısını doldur" düğmesi test hesabını yazar (bilgiler: `utils/sampleUser.ts`).
 
 ### Firebase ile çalıştırma

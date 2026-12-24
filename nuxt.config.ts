@@ -65,9 +65,9 @@ export default defineNuxtConfig({
 
   // Değerler .env dosyasından okunur (NUXT_... ve NUXT_PUBLIC_... değişkenleri)
   runtimeConfig: {
-    apiBase: 'http://localhost:3001/api',
+    apiBase: 'http://127.0.0.1:3001/api',
     public: {
-      apiBase: 'http://localhost:3001/api',
+      apiBase: 'http://127.0.0.1:3001/api',
       firebaseApiKey: '',
       firebaseAuthDomain: '',
       firebaseProjectId: '',

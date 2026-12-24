@@ -11,6 +11,7 @@
     "api": "tsx watch server-api/index.ts",
     "api:start": "tsx server-api/index.ts",
     "dev": "nuxt dev",
+    "predev:all": "tsx scripts/check-ports.ts",
     "dev:all": "concurrently -k -n api,web -c yellow,green \"npm:api\" \"npm:dev\"",
     "build": "nuxt build",
     "generate": "nuxt generate",
