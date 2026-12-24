@@ -1,6 +1,6 @@
 # Proje Raporu (taslak)
 
-**Öğrenci:** _ad, numara_ · **Hedef site:** drinkprimeturkey.com · **Depo:** _bağlantı_
+**Öğrenci:** _ad, numara_ · **Hedef site:** drinkprimeturkey.com · **Depo:** [github.com/ahmetssevenn/prisma-hydration-nuxt](https://github.com/ahmetssevenn/prisma-hydration-nuxt)
 
 ## 1. Amaç
 
