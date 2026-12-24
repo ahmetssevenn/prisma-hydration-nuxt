@@ -200,3 +200,78 @@ body.no-scroll {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Formların ortak düzeni */
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-error {
+  font-size: 13px;
+  color: var(--color-danger);
+}
+
+.form-note {
+  padding: 12px;
+  font-size: 13px;
+  line-height: 19px;
+  background-color: #f5f5f5;
+}
+
+.form-note button,
+.stack-form__links a {
+  text-decoration: underline;
+}
+
+.stack-form__links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Sayfaların paylaştığı küçük yerleşimler */
+.page-title {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 48px;
+  align-items: start;
+}
+
+.option-list {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 1100px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
