@@ -1,4 +1,4 @@
-# Proje Raporu (taslak)
+# Proje Raporu
 
 **Öğrenci:** Ahmet_SEVEN_230101077 · **Hedef site:** drinkprimeturkey.com · **Depo:** [github.com/ahmetssevenn/prisma-hydration-nuxt](https://github.com/ahmetssevenn/prisma-hydration-nuxt)
 
