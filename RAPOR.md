@@ -1,6 +1,6 @@
 # Proje Raporu (taslak)
 
-**Öğrenci:** _ad, numara_ · **Hedef site:** drinkprimeturkey.com · **Depo:** [github.com/ahmetssevenn/prisma-hydration-nuxt](https://github.com/ahmetssevenn/prisma-hydration-nuxt)
+**Öğrenci:** Ahmet_SEVEN_230101077 · **Hedef site:** drinkprimeturkey.com · **Depo:** [github.com/ahmetssevenn/prisma-hydration-nuxt](https://github.com/ahmetssevenn/prisma-hydration-nuxt)
 
 ## 1. Amaç
 
@@ -40,6 +40,12 @@ Gerçek bir e-ticaret sitesinin arayüzünü ve alışveriş akışını Nuxt 3,
 
 ## 7. Yapay zekâ kullanımı ve kişisel değerlendirme
 
-Kod Claude Code ile yazıldı; ayrıntılar `AI-LOG.md` dosyasındadır.
+Bu projede kodu Claude Code yazdı; ayrıntılar `AI-LOG.md` dosyasındadır. Ben hedef siteyi ve gereksinimleri verdim, sonucu çalıştırıp denedim, Firebase ve GitHub hesaplarını sağladım ve yayımlama kararlarını verdim. Firebase yapılandırma değerlerini yapay zekâyla paylaşmadım, `.env` dosyasına kendim girdim.
 
-_Öğrencinin kendi değerlendirmesi: ne öğrendim, neyi değiştirdim, neyi farklı yapardım._
+Yapay zekânın en büyük katkısı hız oldu. Bileşenler, API, örnek veri ve testler kısa sürede ortaya çıktı. Buna karşılık ilk çıktı her zaman doğru değildi. Bazı bileşenler önce yanlış klasöre yazıldı, ilk tasarım hedef siteden yer yer ayrılıyordu ve bazı testler yanlış alan adları kullanıyordu. Bunlar ancak kod çalıştırılıp hedef siteyle karşılaştırılınca düzeldi.
+
+Beni en çok uğraştıran sorun, sitenin ürünleri yüklememesiydi. Siteyi birkaç terminalde birden başlatmıştım ve kopyalardan biri API'nin portunu almıştı. Otomatik testler bunu yakalamamıştı, sorun ancak siteyi kullanırken ortaya çıktı. Çözüm olarak başlatma komutuna port denetimi eklendi.
+
+Projenin eksiklerini de biliyorum: sipariş tutarı sunucuda doğrulanmıyor ve sayfa çok hızlı yenilenirse son favori kaydı kaybolabiliyor. Projeye yeniden başlasaydım sipariş oluşturmayı sunucuya taşırdım.
+
+Bu projede en çok öğrendiğim konu SSR, SSG ve CSR arasındaki fark oldu. SSR'de sayfa her istekte sunucuda hazırlanır; fiyatı ve stoğu değişen ürün sayfaları bu yüzden SSR. SSG'de sayfa derleme sırasında bir kez üretilir; Hakkımızda ve SSS gibi değişmeyen sayfalar için bu yeterli. CSR'de sayfa tarayıcıda oluşur; sepet ve hesap gibi kişiye özel, arama motorunda görünmesi gerekmeyen sayfalarda bunu kullandık.
